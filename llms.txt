@@ -1,0 +1,81 @@
+# SupurgAI
+
+> Ev, ofis, atölye ve depo için bağımsız robot süpürge, sanayi süpürgesi ve hava temizleyici karar platformu (Türkiye).
+
+- Canlı site: https://supurgai.vercel.app/
+- Son güncelleme: 2026-12-28
+- Model kapsamı: 28 doğrulanmış Aralık 2026 modeli (18 süpürge/sanayi + 10 hava temizleyici)
+- Monetizasyon durumu: %100 bağımsız, sıfır komisyon dönemi (yönlendirmeler doğrudan resmi marka ve güvenilir katalog sayfalarına yapılır).
+
+## Temel Mühendislik Kuralları
+- **4,8 ACH Kuralı (Hava Temizleme):** Gerçek oda kapsama alanı = `CADR (m³/h) / 11,52` (2,4 m tavan yüksekliği, saatte 4,8 tam hava değişimi). Üretici broşürlerindeki maksimum m² değerleri yerine gerçek hacim (`En × Boy × Tavan × 4,8`) kullanılır.
+- **3 Yıllık Gerçek Maliyet (TCO):** Cihaz fiyatına ek olarak HEPA filtre, toz torbası, paspas pedi ve yan fırça sarf maliyetleri 3 yıllık toplamda gösterilir.
+- **KVKK Sıfır-Kayıt Ölçümü:** Fotoğraflar tarayıcı içinde (cihaz içi) analiz edilir; sunucuya fotoğraf kaydedilmez.
+- **SEDDK Uyumluluğu:** Doğrudan sigorta satışı yapılmaz; talepler yalnızca KVKK açık onayıyla lisanslı iş ortaklarına yönlendirilir.
+
+## Doğrulanmış Süpürge & Sanayi Tipi Modeller (Aralık 2026)
+- **Roborock Saros 20 Sonic**: 36.000 Pa • 45 mm eşik • 7.95 cm ince | Fiyat: 69.189 TL | 3Y TCO: 7.800 TL | Puan: 3.4/5 (163 yorum) | Kaynak: https://tr.roborock.com/
+- **Roborock Qrevo Edge 3 Pro**: Yeni nesil istasyonlu • Akıllı navigasyon | Fiyat: 66.999 TL | 3Y TCO: 7.600 TL | Puan: 4.3/5 (0 yorum) | Kaynak: https://tr.roborock.com/pages/robot-vacuums
+- **Roborock Qrevo Curv 2 Pro**: 25.000 Pa • 40 mm AdaptiLift • 100°C mop | Fiyat: 56.699 TL | 3Y TCO: 7.200 TL | Puan: 4.1/5 (202 yorum) | Kaynak: https://tr.roborock.com/pages/robot-vacuums
+- **Roborock Qrevo L Pro**: 18.500 Pa • 20 mm eşik • İstasyonlu | Fiyat: 34.068 TL | 3Y TCO: 6.400 TL | Puan: 4.1/5 (322 yorum) | Kaynak: https://tr.roborock.com/pages/robot-vacuums
+- **Roborock Q8 Max Pro**: Çift kauçuk fırça • Fiyat/performans | Fiyat: 17.953 TL | 3Y TCO: 5.200 TL | Puan: 4.2/5 (1879 yorum) | Kaynak: https://tr.roborock.com/pages/robot-vacuums
+- **Dreame X60 Ultra Complete**: 2026 en yeni amiral • Tam otonom istasyon | Fiyat: 77.322 TL | 3Y TCO: 8.200 TL | Puan: 4.6/5 (0 yorum) | Kaynak: https://tr.forum.dreametech.com/
+- **Dreame X50 Ultra Complete**: Geri çekilebilir ayaklı • DuoBrush | Fiyat: 46.799 TL | 3Y TCO: 7.400 TL | Puan: 4.5/5 (0 yorum) | Kaynak: https://tr.forum.dreametech.com/forum.php?mod=viewthread&tid=156
+- **Dreame X40 Ultra**: 12.000 Pa • Uzayan mop kolu • İstasyonlu | Fiyat: 29.399 TL | 3Y TCO: 6.800 TL | Puan: 4.3/5 (1037 yorum) | Kaynak: https://tr.forum.dreametech.com/
+- **Dreame L10s Pro Gen 2**: 7.000 Pa • Fiyat/performans • Mop | Fiyat: 9.799 TL | 3Y TCO: 4.900 TL | Puan: 4.5/5 (831 yorum) | Kaynak: https://www.akakce.com/robot-supurge.html
+- **Xiaomi Robot Vacuum 5 Pro**: 20.000 Pa • 5 MP AI kamera • 75 gün hazne | Fiyat: 49.999 TL | 3Y TCO: 6.200 TL | Puan: 4.4/5 (0 yorum) | Kaynak: https://www.mi.com/tr/product/xiaomi-robot-vacuum-5-pro/
+- **Xiaomi Robot Vacuum H40**: 10.000 Pa • 4 L istasyon • Kompakt | Fiyat: 19.499 TL | 3Y TCO: 4.600 TL | Puan: 4.5/5 (43 yorum) | Kaynak: https://www.mi.com/tr/product-list/vacuum-cleaner/robot-vacuum/
+- **Ecovacs Deebot T90 Omni**: 30.000 Pa • OZMO Roller 3.0 • TruePass 4WD | Fiyat: 30.999 TL | 3Y TCO: 7.500 TL | Puan: 3.8/5 (257 yorum) | Kaynak: https://www.hepsiburada.com/robot-supurge-c-80160033
+- **Dyson R2 Nurovi**: Islak + kuru robot • Akıllı navigasyon | Fiyat: 32.429 TL | 3Y TCO: 8.200 TL | Puan: 3.2/5 (146 yorum) | Kaynak: https://www.dyson.com.tr/
+- **Şımart Katya Ü**: 15.000 Pa • Sıcak kurutma • Yerli marka | Fiyat: 27.699 TL | 3Y TCO: 4.200 TL | Puan: 4.8/5 (683 yorum) | Kaynak: https://www.akakce.com/robot-supurge.html
+- **Narwal Freo Z10 Ultra**: 18.000 Pa • Akıllı kir algılama | Fiyat: 24.999 TL | 3Y TCO: 6.100 TL | Puan: 4.3/5 (45 yorum) | Kaynak: https://www.hepsiburada.com/narwal
+- **Kärcher RCV 5**: 5.000 Pa • LiDAR • Alman mühendisliği | Fiyat: 24.900 TL | 3Y TCO: 5.800 TL | Puan: 4.5/5 (63 yorum) | Kaynak: https://www.karcher.com/tr/tr/ev-bahce/urunler/rcv-5-robot-supurge-p12696400
+- **Kärcher Pro IVM 60/30 Sanayi Tipi**: Atölye & depo • Ağır hizmet L/M toz | Fiyat: 124.000 TL | 3Y TCO: 14.500 TL | Puan: 4.7/5 (0 yorum) | Kaynak: https://www.karcher.com/tr/tr/profesyonel/urunler/toz-ve-kati-maddeler-icin-endustriyel-vakum-makineleri-c5323
+- **Cleanvac WD 753 Endüstriyel**: 3.600 W • Islak-kuru • Yerli sanayi | Fiyat: 11.270 TL | 3Y TCO: 3.200 TL | Puan: 4.5/5 (0 yorum) | Kaynak: https://www.cleanvac.com/
+
+## Doğrulanmış Hava Temizleyici Modeller (Aralık 2026)
+- **Xiaomi Air Purifier 4 Pro**: 500 m³/h CADR • 43.4 m² (4.8 ACH) • OLED | Fiyat: 13.426 TL | 3Y TCO: 5.400 TL | Puan: 4.7/5 (0 yorum) | Kaynak: https://www.akakce.com/hava-temizleyici.html
+- **Xiaomi Air Purifier 4 Compact**: 230 m³/h CADR • 20 m² (4.8 ACH) • Sessiz | Fiyat: 5.109 TL | 3Y TCO: 3.400 TL | Puan: 4.5/5 (3101 yorum) | Kaynak: https://www.akakce.com/hava-temizleyici.html
+- **Philips 3200 PureProtect AC3220/10**: Yeni nesil • HEPA NanoProtect • Sessiz | Fiyat: 18.899 TL | 3Y TCO: 7.200 TL | Puan: 4.6/5 (0 yorum) | Kaynak: https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici
+- **Philips 2000i AC2939/10**: 380 m³/h CADR • 33 m² (4.8 ACH) • 46 W | Fiyat: 11.200 TL | 3Y TCO: 6.600 TL | Puan: 4.9/5 (16 yorum) | Kaynak: https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici
+- **Dyson HushJet Kompakt HJ10**: Kompakt • Elektrostatik + Aktif Karbon | Fiyat: 14.499 TL | 3Y TCO: 7.400 TL | Puan: 4.6/5 (113 yorum) | Kaynak: https://www.dyson.com.tr/products/air-quality/hava-temizleyiciler/hushjet-kompakt-hava-temizleyici/yorumlar
+- **Shark NeverChange5 Clean Sense IQ Max**: Uzun ömürlü filtre • Akıllı sensör | Fiyat: 12.499 TL | 3Y TCO: 4.900 TL | Puan: 4.3/5 (812 yorum) | Kaynak: https://www.hepsiburada.com/hava-temizleme-cihazi-c-80162058
+- **Bosch Air 4000**: 300 m³/h CADR • 26 m² (4.8 ACH) • HEPA 13 | Fiyat: 10.749 TL | 3Y TCO: 5.600 TL | Puan: 4.5/5 (0 yorum) | Kaynak: https://www.akakce.com/hava-temizleyici/bosch.html
+- **Daikin MC55W Flash Streamer**: 46 m² sınıfı • 19 dB sessiz • Streamer | Fiyat: 15.500 TL | 3Y TCO: 5.100 TL | Puan: 4.7/5 (0 yorum) | Kaynak: https://www.daikin.com.tr/hava-temizleyici
+- **Winix Zero Pro**: ECARF sertifikalı • True HEPA + Karbon | Fiyat: 17.819 TL | 3Y TCO: 8.500 TL | Puan: 4.7/5 (379 yorum) | Kaynak: https://www.hepsiburada.com/winix
+- **Froumann N100-V Büyük Alan**: Ofis / atölye / depo yüksek kapasite | Fiyat: 48.000 TL | 3Y TCO: 9.800 TL | Puan: 4.6/5 (0 yorum) | Kaynak: https://froumann.com/
+
+
+## Sıkça Sorulan Sorular (20 Soru-Cevap)
+- **[Robot Süpürge] Robot süpürge alırken Pa (emiş gücü) tek başına yeterli mi?** Hayır. Etiketteki 25.000–36.000 Pa değerleri laboratuvar tepe ölçümleridir. Gerçek temizlik performansını fırça tasarımı, halı algılama, eşik tırmanma yüksekliği (20–45 mm), paspas yıkama/kurutma sistemi ve 3 yıllık sarf maliyeti (TCO) birlikte belirler.
+- **[Robot Süpürge] 3 cm veya 4 cm kapı eşiğini hangi robot süpürgeler aşabilir?** Standart robot süpürgelerin çoğu 20 mm (2 cm) eşiğin üzerinde zorlanır. 3–4,5 cm eşiklerde AdaptiLift veya geri çekilebilir ayaklı yeni nesil modeller (ör. Roborock Saros 20 Sonic 45 mm, Dreame X50 Ultra 42 mm, Roborock Qrevo Curv 2 Pro 40 mm) tercih edilmelidir.
+- **[Robot Süpürge] Evcil hayvan (kedi/köpek) tüyü olan evler için hangi özellikler şart?** Saç ve tüy dolanmasını önleyen çift kauçuk veya DuoBrush ana fırça, istasyonda yüksek kapasiteli toz torbası (en az 2,5–4 L) ve alerjen tutuşu için HEPA sınıfı filtre gerekir.
+- **[Robot Süpürge] Robot süpürge mop takılıyken halıyı ıslatır mı?** Yeni nesil istasyonlu modeller halı algıladığında paspas pedlerini otomatik yukarı kaldırır veya istasyonda bırakır. Satın almadan önce paspas kaldırma yüksekliğinin halı hav boyundan fazla olduğundan emin olunmalıdır.
+- **[Robot Süpürge] LiDAR mı yoksa kameralı engel tanıma mı daha iyi?** En güvenilir sonuç ikisinin birlikte kullanıldığı sistemlerdir: LiDAR karanlıkta bile milimetrik oda haritası çıkarırken, AI kamera yerdeki kablo, çorap ve evcil hayvan kazalarını ayırt eder.
+- **[Robot Süpürge] Roborock mu Dreame mi daha mantıklı?** Her iki marka da 2026 üst segmentinde liderdir. Roborock (Qrevo Curv 2 Pro, Saros 20 Sonic) yüksek eşik ve oturmuş haritalamada güçlüdür; Dreame (X40/X50/X60 Ultra) ise kenar uzayan mop ve geniş fiyat/performans merdiveniyle öne çıkar. Karar vermeden önce Türkiye servis sürelerini ve sarf fiyatlarını kıyaslamak gerekir.
+- **[Robot Süpürge] Yerli robot süpürge alternatifi var mı?** Evet. Aralık 2026 verilerinde Şımart Katya Ü (15.000 Pa, sıcak kurutma, düşük sarf maliyeti) 683 değerlendirmede 4,8 puanla öne çıkan yerli seçeneklerden biridir.
+- **[Robot Süpürge] Robot süpürgede en sık yaşanan şikayetler nelerdir?** Türkiye şikayet platformlarında en sık görülen başlıklar; LiDAR/harita sıfırlanması, paspas su vermeme, yan fırça/toz torbası bulunabilirliği ve yetkili servis bekleme süreleridir.
+- **[Robot & Dikey] Dikey şarjlı süpürge mi robot süpürge mi alınmalı?** Günlük düzenli zemin bakımı ve zaman tasarrufu için robot süpürge; merdiven, koltuk arası, araç içi ve ani dökülmeler için dikey/şarjlı süpürge uygundur. Dikey süpürgede yüksek modda pil ömrünün çoğunlukla 12–20 dakika civarında olduğu unutulmamalıdır.
+- **[Atölye & Depo] Atölye veya depoda ince toz ve talaş için ev süpürgesi kullanılır mı?** Hayır. İnce talaş, alçı veya beton tozu ev tipi robot/dikey süpürgelerin motorunu ve filtresini hızla tıkar. Atölye ve depolarda L veya M toz sınıfına sahip sanayi tipi ıslak-kuru vakumlar (ör. Kärcher Pro IVM 60/30, Cleanvac WD 753) kullanılmalıdır.
+- **[Hava Temizleyici] Hava temizleyicide 4,8 ACH kuralı nedir?** Gerçek hava temizliği için cihazın odanın toplam hacmini saatte 4,8 kez çevirmesi gerekir. 2,4 m standart tavan yüksekliğinde gerçek kapsama alanı: CADR (m³/h) ÷ 11,52 formülüyle hesaplanır.
+- **[Hava Temizleyici] 40 m² salon için kaç CADR hava temizleyici gerekir?** 2,8 m tavanlı 40 m² salonun hacmi 112 m³'tür. Saatte 4,8 hava değişimi için yaklaşık 538 m³/h gerçek CADR gerekir. Bu durumda tek bir 500 m³/h cihaz (ör. Xiaomi 4 Pro) sınırda kalır; çok yüksek veya açık alanlarda 2 ünite ya da ticari seri (ör. Froumann) daha etkilidir.
+- **[Hava Temizleyici] Üreticilerin kutuya yazdığı m² değeri neden yanıltıcıdır?** Birçok marka maksimum m² beyanını saatte yalnızca 2 hava değişimine (2 ACH) göre hesaplar. Alerji, evcil hayvan tüyü ve ince toz için gerçekçi değer 4,8 ACH hesabıyla bulunan alandır.
+- **[Hava Temizleyici] Yatak odası için ses seviyesi (dB) kaç olmalı?** Rahat uyku için gece/uyku modunda 25–30 dB altı (en fazla 35 dB) cihazlar önerilir. Daikin MC55W (19 dB) ve Philips 2000i uyku modu bu sınıfta sessiz çalışan örneklerdir.
+- **[Hava Temizleyici] Yemek kokusu ve sigara dumanı için sadece HEPA filtre yeter mi?** Hayır. HEPA filtre polen, toz ve PM2.5 parçacıklarını tutar; koku ve uçucu gazlar (VOC) için kalın granül aktif karbon filtre katmanı gerekir.
+- **[Maliyet & TCO] 3 yıllık gerçek sahip olma maliyeti (TCO) nasıl hesaplanır?** Cihazın ilk satın alma fiyatına ek olarak 3 yıl içinde tüketilecek ortalama HEPA filtre, toz torbası, paspas pedi, ana/yan fırça masrafı toplanır. Ucuz cihazların pahalı orijinal filtreleri 3 yıl sonunda toplam maliyeti büyütebilir.
+- **[Maliyet & TCO] Filtre ve sarf malzemeleri ne sıklıkla değiştirilir?** Standart kullanımda robot süpürge toz torbası 1,5–2 ayda bir, ana/yan fırça 6–12 ayda bir; hava temizleyici HEPA filtresi ise ortam tozuna göre 6–12 ayda bir yenilenmelidir.
+- **[Gizlilik & KVKK] Vision ölçümde yüklediğim oda fotoğrafları sunucuya kaydediliyor mu?** Hayır. Otomatik alan tespiti ve 4 köşe perspektif kalibrasyonu tamamen kendi telefonunuzda veya bilgisayarınızda (tarayıcı içinde) çalışır; sunucuya hiçbir fotoğraf yüklenmez veya kaydedilmez.
+- **[Bağımsızlık] SupurgAI linklerinden komisyon alıyor mu?** Şu an sıfır komisyon / bağımsız dönemdedir. Sayfadaki tüm 'Kaynak →' bağlantıları doğrudan resmi marka ve güvenilir katalog sayfalarına gider; sponsorluk hiçbir zaman teknik puanı etkilemez.
+- **[Garanti & Sigorta] Ek garanti veya sigorta doğrudan siteden mi satılıyor?** Hayır. Doğrudan sigorta poliçesi satışı yapılmaz. Kullanıcı talepleri yalnızca KVKK açık onayıyla lisanslı (SEDDK uyumlu) sigorta iş ortaklarına yönlendirilir.
+
+## Sanayi & Ticari Otonom Temizlik Robotları (Aralık 2026)
+
+- **Kärcher KIRA CV 50 Otonom Vakum Robotu** — 525 m²/saat teorik (300+ m² pratik) • 35 cm • 36V Battery Power+ (3,5 sa) • LiDAR 20m • IEC 63327 | 772.520 TL (Akakçe TR, 26 Ara 2026) | https://www.karcher.com/tr/tr/profesyonel/urunler/kira-cv-50-starter-kit-battery-power-36-75-tr-p83420590
+- **Kärcher KIRA B 50 Otonom Zemin Yıkama Robotu** — 2.300 m²/saat • Opsiyonel oto dolum/boşaltma istasyonu • IEC 63327 | Teklif Bazlı | https://www.karcher.com/tr/tr/profesyonel/urunler/temizlik-robotlari-c184
+- **Pudu CC1 Ticari 4'ü 1 Arada Temizlik Robotu** — 700–1.000 m²/saat • 500 mm • 15 L temiz/kirli tank • PUDU SLAM (Görsel + LiDAR) • 20 mm eşik | Teklif Bazlı | https://www.robotlar.org/tr/temizlik-robotlari/pudu-cc1
+- **Pudu MT1 Endüstriyel Otonom Süpürme Robotu** — 1.800 m²/saat (6.000 spot) • 70 cm • 35 L hazne • 45 Ah (4–8 sa) • VSLAM + LiDAR • AI çöp tanıma • 100.000 m²'ye kadar alan | Teklif Bazlı | https://vovorobotics.com/robotlar/urun/pudu-mt1-kutu-temizlik-robotu/
+
+### Sanayi & Ticari Robot Soru-Cevap
+- **Otel, AVM, fabrika ve depolar için otonom temizlik robotu nasıl seçilir?** Alan büyüklüğü ve zemin tipine göre karar verilmelidir: Halı ve ofis masası altları için kompakt vakum robotları (ör. Kärcher KIRA CV 50, 32 cm yükseklik, 525 m²/saat), AVM/otel/hastane karma zeminleri için 4'ü 1 arada yıkama-süpürme robotları (ör. Pudu CC1, 15 L temiz/kirli tank, 700–1.000 m²/saat), geniş fabrika ve depolar için yüksek kapasiteli zemin yıkama veya süpürme robotları (ör. Kärcher KIRA B 50 — 2.300 m²/saat, Pudu MT1 — 35 L hazne ve 100.000 m²'ye kadar alan desteği) uygundur.
+- **Kärcher KIRA CV 50, Pudu CC1 ve Pudu MT1 arasındaki temel fark nedir?** Kärcher KIRA CV 50 kuru vakum odaklıdır (35 cm genişlik, 36V çift akü ile 3,5 saate kadar çalışma, Aralık 2026 Türkiye listesi 772.520 TL). Pudu CC1 süpürme, vakum, ovalama ve paspası tek gövdede birleştirir (15 L su tankları, 20 mm eşik geçişi, opsiyonel oto su/drenaj istasyonu). Pudu MT1 ise büyük alan kuru süpürücüsüdür (70 cm çift yan fırça, 35 L çöp haznesi, AI çöp tanıma ve 4–8 saat çalışma). Pudu CC1, MT1 ve KIRA B 50 Türkiye'de teklif bazlı satılır.
+- **Ticari ve sanayi tipi temizlik robotlarında IEC 63327 sertifikası ne işe yarar?** IEC 63327, ticari otonom zemin temizleme makinelerinin insanlarla aynı ortamda (ofis, AVM, otel, depo) güvenli çalışmasını denetleyen uluslararası güvenlik standardıdır. LiDAR, ultrasonik ve çarpışma sensörleriyle acil durma, engel algılama ve yaya güvenliği kriterlerini doğrular. Kärcher KIRA CV 50 ve KIRA B 50 gibi kurumsal modeller bu sertifikaya sahiptir.

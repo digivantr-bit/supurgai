@@ -145,59 +145,1055 @@
   </style>
   <meta name="robots" content="index, follow" />
   <meta name="theme-color" content="#1c2026" />
-  <link rel="canonical" href="https://supurgai.com.tr/" />
+  <link rel="canonical" href="https://supurgai.vercel.app/" />
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23f5f7fa'/%3E%3Cstop offset='0.5' stop-color='%238a94a3'/%3E%3Cstop offset='1' stop-color='%231c2026'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%231c2026'/%3E%3Crect x='6' y='6' width='52' height='52' rx='10' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='13' fill='none' stroke='%2353c2a1' stroke-width='4'/%3E%3Ccircle cx='32' cy='32' r='4' fill='%23c4566b'/%3E%3C/svg%3E" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:site_name" content="SupurgAI" />
   <meta property="og:title" content="SupurgAI — Mekanınıza Göre Robot Süpürge ve Hava Temizleyici Seçimi" />
   <meta property="og:description" content="Fotoğraftan cihaz içi otomatik alan ölçümü, 4,8 ACH gerçek CADR hesabı, 3 yıllık TCO ve bağımsız model karşılaştırması. Ev, ofis, atölye ve depo için." />
-  <meta property="og:url" content="https://supurgai.com.tr/" />
+  <meta property="og:url" content="https://supurgai.vercel.app/" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SupurgAI — Bağımsız Robot Süpürge & Hava Temizleyici Karar Platformu" />
   <meta name="twitter:description" content="Cihaz içi alan ölçümü, 4,8 ACH gerçek CADR hesabı ve 3 yıllık toplam maliyet (TCO) karşılaştırması." />
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "name": "SupurgAI",
-        "url": "https://supurgai.com.tr/",
-        "applicationCategory": "UtilitiesApplication",
-        "operatingSystem": "Web",
-        "inLanguage": "tr",
-        "description": "Ev, ofis, atölye ve depo için fotoğraf destekli alan ölçümü, 4,8 ACH CADR hesabı ve 3 yıllık TCO karşılaştırma platformu."
-      },
-      {
-        "@type": "Organization",
-        "name": "SupurgAI",
-        "url": "https://supurgai.com.tr/",
-        "areaServed": "TR"
-      },
-      {
-        "@type": "FAQPage",
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "Fotoğraflarım sunucuya kaydediliyor mu?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Hayır. Alan tespiti ve 4 köşe perspektif kalibrasyonu tamamen cihazınızda (tarayıcı içinde) çalışır; sunucuya yalnızca sayısal m², m³ ve CADR değerleri kaydedilir." }
-          },
-          {
-            "@type": "Question",
-            "name": "4,8 ACH kuralı neden önemli?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Gerçek hava temizliği için cihazın odanın toplam hacmini saatte 4,8 kez çevirmesi gerekir. Üreticilerin maksimum m² beyanları genellikle daha düşük yenileme hızlarına göre hesaplanır." }
-          },
-          {
-            "@type": "Question",
-            "name": "Sigorta ve ek garanti satışı nasıl işliyor?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Doğrudan sigorta poliçesi satışı yapılmaz. Kullanıcı talepleri yalnızca KVKK açık onayıyla lisanslı (SEDDK uyumlu) sigorta iş ortaklarına yönlendirilir." }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "SupurgAI",
+      "url": "https://supurgai.vercel.app/",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "tr",
+      "description": "Ev, ofis, atölye ve depo için cihaz içi otomatik alan ölçümü, 4,8 ACH gerçek CADR hesabı ve 3 yıllık TCO karşılaştırma platformu."
+    },
+    {
+      "@type": "Organization",
+      "name": "SupurgAI",
+      "url": "https://supurgai.vercel.app/",
+      "areaServed": "TR"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Robot süpürge alırken Pa (emiş gücü) tek başına yeterli mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Etiketteki 25.000–36.000 Pa değerleri laboratuvar tepe ölçümleridir. Gerçek temizlik performansını fırça tasarımı, halı algılama, eşik tırmanma yüksekliği (20–45 mm), paspas yıkama/kurutma sistemi ve 3 yıllık sarf maliyeti (TCO) birlikte belirler."
           }
-        ]
-      }
-    ]
-  }
-  </script>
+        },
+        {
+          "@type": "Question",
+          "name": "3 cm veya 4 cm kapı eşiğini hangi robot süpürgeler aşabilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standart robot süpürgelerin çoğu 20 mm (2 cm) eşiğin üzerinde zorlanır. 3–4,5 cm eşiklerde AdaptiLift veya geri çekilebilir ayaklı yeni nesil modeller (ör. Roborock Saros 20 Sonic 45 mm, Dreame X50 Ultra 42 mm, Roborock Qrevo Curv 2 Pro 40 mm) tercih edilmelidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Evcil hayvan (kedi/köpek) tüyü olan evler için hangi özellikler şart?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saç ve tüy dolanmasını önleyen çift kauçuk veya DuoBrush ana fırça, istasyonda yüksek kapasiteli toz torbası (en az 2,5–4 L) ve alerjen tutuşu için HEPA sınıfı filtre gerekir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Robot süpürge mop takılıyken halıyı ıslatır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yeni nesil istasyonlu modeller halı algıladığında paspas pedlerini otomatik yukarı kaldırır veya istasyonda bırakır. Satın almadan önce paspas kaldırma yüksekliğinin halı hav boyundan fazla olduğundan emin olunmalıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "LiDAR mı yoksa kameralı engel tanıma mı daha iyi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "En güvenilir sonuç ikisinin birlikte kullanıldığı sistemlerdir: LiDAR karanlıkta bile milimetrik oda haritası çıkarırken, AI kamera yerdeki kablo, çorap ve evcil hayvan kazalarını ayırt eder."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Roborock mu Dreame mi daha mantıklı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Her iki marka da 2026 üst segmentinde liderdir. Roborock (Qrevo Curv 2 Pro, Saros 20 Sonic) yüksek eşik ve oturmuş haritalamada güçlüdür; Dreame (X40/X50/X60 Ultra) ise kenar uzayan mop ve geniş fiyat/performans merdiveniyle öne çıkar. Karar vermeden önce Türkiye servis sürelerini ve sarf fiyatlarını kıyaslamak gerekir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yerli robot süpürge alternatifi var mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Evet. Aralık 2026 verilerinde Şımart Katya Ü (15.000 Pa, sıcak kurutma, düşük sarf maliyeti) 683 değerlendirmede 4,8 puanla öne çıkan yerli seçeneklerden biridir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Robot süpürgede en sık yaşanan şikayetler nelerdir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Türkiye şikayet platformlarında en sık görülen başlıklar; LiDAR/harita sıfırlanması, paspas su vermeme, yan fırça/toz torbası bulunabilirliği ve yetkili servis bekleme süreleridir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Dikey şarjlı süpürge mi robot süpürge mi alınmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Günlük düzenli zemin bakımı ve zaman tasarrufu için robot süpürge; merdiven, koltuk arası, araç içi ve ani dökülmeler için dikey/şarjlı süpürge uygundur. Dikey süpürgede yüksek modda pil ömrünün çoğunlukla 12–20 dakika civarında olduğu unutulmamalıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Atölye veya depoda ince toz ve talaş için ev süpürgesi kullanılır mı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. İnce talaş, alçı veya beton tozu ev tipi robot/dikey süpürgelerin motorunu ve filtresini hızla tıkar. Atölye ve depolarda L veya M toz sınıfına sahip sanayi tipi ıslak-kuru vakumlar (ör. Kärcher Pro IVM 60/30, Cleanvac WD 753) kullanılmalıdır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Hava temizleyicide 4,8 ACH kuralı nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gerçek hava temizliği için cihazın odanın toplam hacmini saatte 4,8 kez çevirmesi gerekir. 2,4 m standart tavan yüksekliğinde gerçek kapsama alanı: CADR (m³/h) ÷ 11,52 formülüyle hesaplanır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "40 m² salon için kaç CADR hava temizleyici gerekir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "2,8 m tavanlı 40 m² salonun hacmi 112 m³'tür. Saatte 4,8 hava değişimi için yaklaşık 538 m³/h gerçek CADR gerekir. Bu durumda tek bir 500 m³/h cihaz (ör. Xiaomi 4 Pro) sınırda kalır; çok yüksek veya açık alanlarda 2 ünite ya da ticari seri (ör. Froumann) daha etkilidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Üreticilerin kutuya yazdığı m² değeri neden yanıltıcıdır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Birçok marka maksimum m² beyanını saatte yalnızca 2 hava değişimine (2 ACH) göre hesaplar. Alerji, evcil hayvan tüyü ve ince toz için gerçekçi değer 4,8 ACH hesabıyla bulunan alandır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yatak odası için ses seviyesi (dB) kaç olmalı?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Rahat uyku için gece/uyku modunda 25–30 dB altı (en fazla 35 dB) cihazlar önerilir. Daikin MC55W (19 dB) ve Philips 2000i uyku modu bu sınıfta sessiz çalışan örneklerdir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Yemek kokusu ve sigara dumanı için sadece HEPA filtre yeter mi?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. HEPA filtre polen, toz ve PM2.5 parçacıklarını tutar; koku ve uçucu gazlar (VOC) için kalın granül aktif karbon filtre katmanı gerekir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "3 yıllık gerçek sahip olma maliyeti (TCO) nasıl hesaplanır?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cihazın ilk satın alma fiyatına ek olarak 3 yıl içinde tüketilecek ortalama HEPA filtre, toz torbası, paspas pedi, ana/yan fırça masrafı toplanır. Ucuz cihazların pahalı orijinal filtreleri 3 yıl sonunda toplam maliyeti büyütebilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Filtre ve sarf malzemeleri ne sıklıkla değiştirilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Standart kullanımda robot süpürge toz torbası 1,5–2 ayda bir, ana/yan fırça 6–12 ayda bir; hava temizleyici HEPA filtresi ise ortam tozuna göre 6–12 ayda bir yenilenmelidir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vision ölçümde yüklediğim oda fotoğrafları sunucuya kaydediliyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Otomatik alan tespiti ve 4 köşe perspektif kalibrasyonu tamamen kendi telefonunuzda veya bilgisayarınızda (tarayıcı içinde) çalışır; sunucuya hiçbir fotoğraf yüklenmez veya kaydedilmez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "SupurgAI linklerinden komisyon alıyor mu?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Şu an sıfır komisyon / bağımsız dönemdedir. Sayfadaki tüm 'Kaynak →' bağlantıları doğrudan resmi marka ve güvenilir katalog sayfalarına gider; sponsorluk hiçbir zaman teknik puanı etkilemez."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ek garanti veya sigorta doğrudan siteden mi satılıyor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hayır. Doğrudan sigorta poliçesi satışı yapılmaz. Kullanıcı talepleri yalnızca KVKK açık onayıyla lisanslı (SEDDK uyumlu) sigorta iş ortaklarına yönlendirilir."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Otel, AVM, fabrika ve depolar için otonom temizlik robotu nasıl seçilir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Alan büyüklüğü ve zemin tipine göre karar verilmelidir: Halı ve ofis masası altları için kompakt vakum robotları (ör. Kärcher KIRA CV 50, 32 cm yükseklik, 525 m²/saat), AVM/otel/hastane karma zeminleri için 4'ü 1 arada yıkama-süpürme robotları (ör. Pudu CC1, 15 L temiz/kirli tank, 700–1.000 m²/saat), geniş fabrika ve depolar için yüksek kapasiteli zemin yıkama veya süpürme robotları (ör. Kärcher KIRA B 50 — 2.300 m²/saat, Pudu MT1 — 35 L hazne ve 100.000 m²'ye kadar alan desteği) uygundur."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kärcher KIRA CV 50, Pudu CC1 ve Pudu MT1 arasındaki temel fark nedir?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Kärcher KIRA CV 50 kuru vakum odaklıdır (35 cm genişlik, 36V çift akü ile 3,5 saate kadar çalışma, Aralık 2026 Türkiye listesi 772.520 TL). Pudu CC1 süpürme, vakum, ovalama ve paspası tek gövdede birleştirir (15 L su tankları, 20 mm eşik geçişi, opsiyonel oto su/drenaj istasyonu). Pudu MT1 ise büyük alan kuru süpürücüsüdür (70 cm çift yan fırça, 35 L çöp haznesi, AI çöp tanıma ve 4–8 saat çalışma). Pudu CC1, MT1 ve KIRA B 50 Türkiye'de teklif bazlı satılır."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Ticari ve sanayi tipi temizlik robotlarında IEC 63327 sertifikası ne işe yarar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "IEC 63327, ticari otonom zemin temizleme makinelerinin insanlarla aynı ortamda (ofis, AVM, otel, depo) güvenli çalışmasını denetleyen uluslararası güvenlik standardıdır. LiDAR, ultrasonik ve çarpışma sensörleriyle acil durma, engel algılama ve yaya güvenliği kriterlerini doğrular. Kärcher KIRA CV 50 ve KIRA B 50 gibi kurumsal modeller bu sertifikaya sahiptir."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "SupurgAI 2026 Doğrulanmış Robot Süpürge ve Hava Temizleyici Kataloğu",
+      "numberOfItems": 32,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "Product",
+            "name": "Roborock Saros 20 Sonic",
+            "brand": {
+              "@type": "Brand",
+              "name": "Roborock"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "36.000 Pa • 45 mm eşik • 7,95 cm ince",
+            "url": "https://tr.roborock.com/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 69189,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.roborock.com/"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 3.4,
+              "reviewCount": 163,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "Product",
+            "name": "Roborock Qrevo Edge 3 Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Roborock"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "Yeni nesil istasyonlu • Akıllı navigasyon",
+            "url": "https://tr.roborock.com/pages/robot-vacuums",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 66999,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.roborock.com/pages/robot-vacuums"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "Product",
+            "name": "Roborock Qrevo Curv 2 Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Roborock"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "25.000 Pa • 40 mm AdaptiLift • 100°C mop",
+            "url": "https://tr.roborock.com/pages/robot-vacuums",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 56699,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.roborock.com/pages/robot-vacuums"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.1,
+              "reviewCount": 202,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "Product",
+            "name": "Roborock Qrevo L Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Roborock"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "18.500 Pa • 20 mm eşik • İstasyonlu",
+            "url": "https://tr.roborock.com/pages/robot-vacuums",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 34068,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.roborock.com/pages/robot-vacuums"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.1,
+              "reviewCount": 322,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "Product",
+            "name": "Roborock Q8 Max Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Roborock"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "Çift kauçuk fırça • Fiyat/performans",
+            "url": "https://tr.roborock.com/pages/robot-vacuums",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 17953,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.roborock.com/pages/robot-vacuums"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.2,
+              "reviewCount": 1879,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "Product",
+            "name": "Dreame X60 Ultra Complete",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dreame"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "2026 en yeni amiral • Tam otonom istasyon",
+            "url": "https://tr.forum.dreametech.com/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 77322,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.forum.dreametech.com/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "Product",
+            "name": "Dreame X50 Ultra Complete",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dreame"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "Geri çekilebilir ayaklı • DuoBrush",
+            "url": "https://tr.forum.dreametech.com/forum.php?mod=viewthread&tid=156",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 46799,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.forum.dreametech.com/forum.php?mod=viewthread&tid=156"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "Product",
+            "name": "Dreame X40 Ultra",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dreame"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "12.000 Pa • Uzayan mop kolu • İstasyonlu",
+            "url": "https://tr.forum.dreametech.com/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 29399,
+              "availability": "https://schema.org/InStock",
+              "url": "https://tr.forum.dreametech.com/"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.3,
+              "reviewCount": 1037,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "Product",
+            "name": "Dreame L10s Pro Gen 2",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dreame"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "7.000 Pa • Fiyat/performans • Mop",
+            "url": "https://www.akakce.com/robot-supurge.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 9799,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.akakce.com/robot-supurge.html"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.5,
+              "reviewCount": 831,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "Product",
+            "name": "Xiaomi Robot Vacuum 5 Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Xiaomi"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "20.000 Pa • 5 MP AI kamera • 75 gün hazne",
+            "url": "https://www.mi.com/tr/product/xiaomi-robot-vacuum-5-pro/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 49999,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.mi.com/tr/product/xiaomi-robot-vacuum-5-pro/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "Product",
+            "name": "Xiaomi Robot Vacuum H40",
+            "brand": {
+              "@type": "Brand",
+              "name": "Xiaomi"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "10.000 Pa • 4 L istasyon • Kompakt",
+            "url": "https://www.mi.com/tr/product-list/vacuum-cleaner/robot-vacuum/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 19499,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.mi.com/tr/product-list/vacuum-cleaner/robot-vacuum/"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.5,
+              "reviewCount": 43,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "Product",
+            "name": "Ecovacs Deebot T90 Omni",
+            "brand": {
+              "@type": "Brand",
+              "name": "Ecovacs"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "30.000 Pa • OZMO Roller 3.0 • TruePass 4WD",
+            "url": "https://www.hepsiburada.com/robot-supurge-c-80160033",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 30999,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.hepsiburada.com/robot-supurge-c-80160033"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 3.8,
+              "reviewCount": 257,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "Product",
+            "name": "Dyson R2 Nurovi",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dyson"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "Islak + kuru robot • Akıllı navigasyon",
+            "url": "https://www.dyson.com.tr/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 32429,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.dyson.com.tr/"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 3.2,
+              "reviewCount": 146,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "Product",
+            "name": "Şımart Katya Ü",
+            "brand": {
+              "@type": "Brand",
+              "name": "Şımart"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "15.000 Pa • Sıcak kurutma • Yerli marka",
+            "url": "https://www.akakce.com/robot-supurge.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 27699,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.akakce.com/robot-supurge.html"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.8,
+              "reviewCount": 683,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "Product",
+            "name": "Narwal Freo Z10 Ultra",
+            "brand": {
+              "@type": "Brand",
+              "name": "Narwal"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "18.000 Pa • Akıllı kir algılama",
+            "url": "https://www.hepsiburada.com/narwal",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 24999,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.hepsiburada.com/narwal"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.3,
+              "reviewCount": 45,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "Product",
+            "name": "Kärcher RCV 5",
+            "brand": {
+              "@type": "Brand",
+              "name": "Kärcher"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "5.000 Pa • LiDAR • Alman mühendisliği",
+            "url": "https://www.karcher.com/tr/tr/ev-bahce/urunler/rcv-5-robot-supurge-p12696400",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 24900,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.karcher.com/tr/tr/ev-bahce/urunler/rcv-5-robot-supurge-p12696400"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.5,
+              "reviewCount": 63,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "Product",
+            "name": "Kärcher Pro IVM 60/30 Sanayi Tipi",
+            "brand": {
+              "@type": "Brand",
+              "name": "Kärcher Pro"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "Atölye & depo • Ağır hizmet L/M toz",
+            "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/toz-ve-kati-maddeler-icin-endustriyel-vakum-makineleri-c5323",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 124000,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/toz-ve-kati-maddeler-icin-endustriyel-vakum-makineleri-c5323"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "Product",
+            "name": "Cleanvac WD 753 Endüstriyel",
+            "brand": {
+              "@type": "Brand",
+              "name": "Cleanvac"
+            },
+            "category": "Robot / Sanayi Süpürge",
+            "description": "3.600 W • Islak-kuru • Yerli sanayi",
+            "url": "https://www.cleanvac.com/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 11270,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.cleanvac.com/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "Product",
+            "name": "Xiaomi Air Purifier 4 Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Xiaomi"
+            },
+            "category": "Hava Temizleyici",
+            "description": "500 m³/h CADR • 43,4 m² (4,8 ACH) • OLED",
+            "url": "https://www.akakce.com/hava-temizleyici.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 13426,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.akakce.com/hava-temizleyici.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "Product",
+            "name": "Xiaomi Air Purifier 4 Compact",
+            "brand": {
+              "@type": "Brand",
+              "name": "Xiaomi"
+            },
+            "category": "Hava Temizleyici",
+            "description": "230 m³/h CADR • 20 m² (4,8 ACH) • Sessiz",
+            "url": "https://www.akakce.com/hava-temizleyici.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 5109,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.akakce.com/hava-temizleyici.html"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.5,
+              "reviewCount": 3101,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "Product",
+            "name": "Philips 3200 PureProtect AC3220/10",
+            "brand": {
+              "@type": "Brand",
+              "name": "Philips"
+            },
+            "category": "Hava Temizleyici",
+            "description": "Yeni nesil • HEPA NanoProtect • Sessiz",
+            "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 18899,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "Product",
+            "name": "Philips 2000i AC2939/10",
+            "brand": {
+              "@type": "Brand",
+              "name": "Philips"
+            },
+            "category": "Hava Temizleyici",
+            "description": "380 m³/h CADR • 33 m² (4,8 ACH) • 46 W",
+            "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 11200,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.9,
+              "reviewCount": 16,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "Product",
+            "name": "Dyson HushJet Kompakt HJ10",
+            "brand": {
+              "@type": "Brand",
+              "name": "Dyson"
+            },
+            "category": "Hava Temizleyici",
+            "description": "Kompakt • Elektrostatik + Aktif Karbon",
+            "url": "https://www.dyson.com.tr/products/air-quality/hava-temizleyiciler/hushjet-kompakt-hava-temizleyici/yorumlar",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 14499,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.dyson.com.tr/products/air-quality/hava-temizleyiciler/hushjet-kompakt-hava-temizleyici/yorumlar"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.6,
+              "reviewCount": 113,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@type": "Product",
+            "name": "Shark NeverChange5 Clean Sense IQ Max",
+            "brand": {
+              "@type": "Brand",
+              "name": "Shark"
+            },
+            "category": "Hava Temizleyici",
+            "description": "Uzun ömürlü filtre • Akıllı sensör",
+            "url": "https://www.hepsiburada.com/hava-temizleme-cihazi-c-80162058",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 12499,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.hepsiburada.com/hava-temizleme-cihazi-c-80162058"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.3,
+              "reviewCount": 812,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@type": "Product",
+            "name": "Bosch Air 4000",
+            "brand": {
+              "@type": "Brand",
+              "name": "Bosch"
+            },
+            "category": "Hava Temizleyici",
+            "description": "300 m³/h CADR • 26 m² (4,8 ACH) • HEPA 13",
+            "url": "https://www.akakce.com/hava-temizleyici/bosch.html",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 10749,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.akakce.com/hava-temizleyici/bosch.html"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 26,
+          "item": {
+            "@type": "Product",
+            "name": "Daikin MC55W Flash Streamer",
+            "brand": {
+              "@type": "Brand",
+              "name": "Daikin"
+            },
+            "category": "Hava Temizleyici",
+            "description": "46 m² sınıfı • 19 dB sessiz • Streamer",
+            "url": "https://www.daikin.com.tr/hava-temizleyici",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 15500,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.daikin.com.tr/hava-temizleyici"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 27,
+          "item": {
+            "@type": "Product",
+            "name": "Winix Zero Pro",
+            "brand": {
+              "@type": "Brand",
+              "name": "Winix"
+            },
+            "category": "Hava Temizleyici",
+            "description": "ECARF sertifikalı • True HEPA + Karbon",
+            "url": "https://www.hepsiburada.com/winix",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 17819,
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.hepsiburada.com/winix"
+            },
+            "aggregateRating": {
+              "@type": "AggregateRating",
+              "ratingValue": 4.7,
+              "reviewCount": 379,
+              "bestRating": 5,
+              "worstRating": 1
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 28,
+          "item": {
+            "@type": "Product",
+            "name": "Froumann N100-V Büyük Alan",
+            "brand": {
+              "@type": "Brand",
+              "name": "Froumann"
+            },
+            "category": "Hava Temizleyici",
+            "description": "Ofis / atölye / depo yüksek kapasite",
+            "url": "https://froumann.com/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "price": 48000,
+              "availability": "https://schema.org/InStock",
+              "url": "https://froumann.com/"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 29,
+          "item": {
+            "@type": "Product",
+            "name": "Kärcher KIRA CV 50 Otonom Vakum Robotu",
+            "brand": {
+              "@type": "Brand",
+              "name": "Kärcher"
+            },
+            "category": "Sanayi & Ticari Otonom Temizlik Robotu",
+            "description": "525 m²/saat teorik (300+ m² pratik) • 35 cm • 36V Battery Power+ (3,5 sa) • LiDAR 20m • IEC 63327",
+            "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/kira-cv-50-starter-kit-battery-power-36-75-tr-p83420590",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/kira-cv-50-starter-kit-battery-power-36-75-tr-p83420590",
+              "price": 772520
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 30,
+          "item": {
+            "@type": "Product",
+            "name": "Kärcher KIRA B 50 Otonom Zemin Yıkama Robotu",
+            "brand": {
+              "@type": "Brand",
+              "name": "Kärcher"
+            },
+            "category": "Sanayi & Ticari Otonom Temizlik Robotu",
+            "description": "2.300 m²/saat • Otonom fırçalı zemin yıkama-kurutma • Ops. oto dolum/boşaltma istasyonu • IEC 63327",
+            "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/temizlik-robotlari-c184",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/temizlik-robotlari-c184"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 31,
+          "item": {
+            "@type": "Product",
+            "name": "Pudu CC1 Ticari 4'ü 1 Arada Temizlik Robotu",
+            "brand": {
+              "@type": "Brand",
+              "name": "Pudu"
+            },
+            "category": "Sanayi & Ticari Otonom Temizlik Robotu",
+            "description": "700–1.000 m²/saat • 500 mm • 15 L temiz/kirli tank • PUDU SLAM (Görsel + LiDAR) • 20 mm eşik",
+            "url": "https://www.robotlar.org/tr/temizlik-robotlari/pudu-cc1",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "availability": "https://schema.org/InStock",
+              "url": "https://www.robotlar.org/tr/temizlik-robotlari/pudu-cc1"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 32,
+          "item": {
+            "@type": "Product",
+            "name": "Pudu MT1 Endüstriyel Otonom Süpürme Robotu",
+            "brand": {
+              "@type": "Brand",
+              "name": "Pudu"
+            },
+            "category": "Sanayi & Ticari Otonom Temizlik Robotu",
+            "description": "1.800 m²/saat (6.000 spot) • 70 cm • 35 L hazne • 45 Ah (4–8 sa) • VSLAM + LiDAR • AI çöp tanıma",
+            "url": "https://vovorobotics.com/robotlar/urun/pudu-mt1-kutu-temizlik-robotu/",
+            "offers": {
+              "@type": "Offer",
+              "priceCurrency": "TRY",
+              "availability": "https://schema.org/InStock",
+              "url": "https://vovorobotics.com/robotlar/urun/pudu-mt1-kutu-temizlik-robotu/"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
 </head>
 <body>
   <div class="chrome-bar"></div>
@@ -554,7 +1550,7 @@
     <!-- ==================== PAGE 4: GUIDE & FAQ ==================== -->
     <div id="page-guide" class="hidden max-w-[1220px] mx-auto px-4 sm:px-6 py-10 space-y-10">
       <div class="border-b hairline pb-4">
-        <p class="font-mono-num text-[11px] tracking-[0.14em] text-[#144235] font-semibold">TEKNİK REHBER &bull; SSS</p>
+        <p class="font-mono-num text-[11px] tracking-[0.14em] text-[#144235] font-semibold">TEKNİK REHBER &bull; 20 KAPSAMLI SORU-CEVAP (SEO &amp; GEO)</p>
         <h2 class="font-display text-3xl text-[#1c2026]">Cihaz alırken gerçekten önemli 4 hesap</h2>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
@@ -1250,6 +2246,81 @@
             ],
             "url": "https://froumann.com/",
             "note": "Yüksek hacimli ticari ve atölye alanları için profesyonel hava temizleyici."
+      },
+      {
+            "id": "v19",
+            "cat": "vacuum",
+            "brand": "Kärcher",
+            "model": "KIRA CV 50 Otonom Vakum Robotu",
+            "spec": "525 m²/saat teorik (300+ m² pratik) • 35 cm • 36V Battery Power+ (3,5 sa) • LiDAR 20m • IEC 63327",
+            "pa": 0,
+            "thresh": 0,
+            "price": 772520,
+            "tco": 0,
+            "score": 4.7,
+            "reviews": 0,
+            "spaces": [
+                  "office",
+                  "warehouse"
+            ],
+            "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/kira-cv-50-starter-kit-battery-power-36-75-tr-p83420590",
+            "note": "Halı ve sert zeminler için ticari otonom süpürge robotu; 32 cm yükseklik ile masa altlarına girer, 4G/LTE + Wi-Fi, Akakçe TR tek satıcı (26 Ara 2026)."
+      },
+      {
+            "id": "v20",
+            "cat": "vacuum",
+            "brand": "Kärcher",
+            "model": "KIRA B 50 Otonom Zemin Yıkama Robotu",
+            "spec": "2.300 m²/saat • Otonom fırçalı zemin yıkama-kurutma • Ops. oto dolum/boşaltma istasyonu • IEC 63327",
+            "pa": 0,
+            "thresh": 0,
+            "price": 0,
+            "tco": 0,
+            "score": 4.8,
+            "reviews": 0,
+            "spaces": [
+                  "warehouse"
+            ],
+            "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/temizlik-robotlari-c184",
+            "note": "Depo, fabrika ve geniş sert zeminler için otonom zemin yıkama-kurutma robotu. Türkiye fiyatı teklif bazlıdır."
+      },
+      {
+            "id": "v21",
+            "cat": "vacuum",
+            "brand": "Pudu",
+            "model": "CC1 Ticari 4'ü 1 Arada Temizlik Robotu",
+            "spec": "700–1.000 m²/saat • 500 mm • 15 L temiz/kirli tank • PUDU SLAM (Görsel + LiDAR) • 20 mm eşik",
+            "pa": 0,
+            "thresh": 20,
+            "price": 0,
+            "tco": 0,
+            "score": 4.7,
+            "reviews": 0,
+            "spaces": [
+                  "office",
+                  "warehouse"
+            ],
+            "url": "https://www.robotlar.org/tr/temizlik-robotlari/pudu-cc1",
+            "note": "Süpürme, ovalama, vakumlama ve paspas tek gövdede; AVM, otel, ofis ve hastaneler için opsiyonel oto su/drenaj istasyonlu. Türkiye fiyatı teklif bazlıdır."
+      },
+      {
+            "id": "v22",
+            "cat": "vacuum",
+            "brand": "Pudu",
+            "model": "MT1 Endüstriyel Otonom Süpürme Robotu",
+            "spec": "1.800 m²/saat (6.000 spot) • 70 cm • 35 L hazne • 45 Ah (4–8 sa) • VSLAM + LiDAR • AI çöp tanıma",
+            "pa": 0,
+            "thresh": 0,
+            "price": 0,
+            "tco": 0,
+            "score": 4.8,
+            "reviews": 0,
+            "spaces": [
+                  "workshop",
+                  "warehouse"
+            ],
+            "url": "https://vovorobotics.com/robotlar/urun/pudu-mt1-kutu-temizlik-robotu/",
+            "note": "100.000 m²'ye kadar fabrika, depo, havalimanı ve AVM alanları için 7/24 oto istasyonlu otonom süpürücü. Türkiye fiyatı teklif bazlıdır."
       }
 ];
 
@@ -1282,11 +2353,122 @@
     };
 
     const FAQS = [
-      { q: "Fotoğrafım sunucunuza kaydediliyor mu?", a: "Hayır. 4 köşe perspektif kalibrasyonu tamamen kendi tarayıcınızda çalışır; sunucuya görsel gönderilmez." },
-      { q: "Sponsorlu markalar AI puanını etkiliyor mu?", a: "Hayır. Teknik puan (emilim, eşik, CADR, desibel ve 3 yıllık TCO) sponsorluk durumundan tamamen bağımsız hesaplanır." },
-      { q: "İndirimli sigorta / ek garanti burada mı satılıyor?", a: "Hayır. Türkiye’de doğrudan poliçe satışı SEDDK lisansı gerektirdiğinden yalnızca KVKK onaylı ön talep lisanslı iş ortağımıza yönlendirilir." },
-      { q: "Eski cihazımı doğrudan siz mi satın alıyorsunuz?", a: "Stok tutmuyoruz. Cihazın tahmini aralığını gösterip yenileme iş ortağımıza yönlendiriyoruz." }
-    ];
+  {
+    "cat": "Robot Süpürge",
+    "q": "Robot süpürge alırken Pa (emiş gücü) tek başına yeterli mi?",
+    "a": "Hayır. Etiketteki 25.000–36.000 Pa değerleri laboratuvar tepe ölçümleridir. Gerçek temizlik performansını fırça tasarımı, halı algılama, eşik tırmanma yüksekliği (20–45 mm), paspas yıkama/kurutma sistemi ve 3 yıllık sarf maliyeti (TCO) birlikte belirler."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "3 cm veya 4 cm kapı eşiğini hangi robot süpürgeler aşabilir?",
+    "a": "Standart robot süpürgelerin çoğu 20 mm (2 cm) eşiğin üzerinde zorlanır. 3–4,5 cm eşiklerde AdaptiLift veya geri çekilebilir ayaklı yeni nesil modeller (ör. Roborock Saros 20 Sonic 45 mm, Dreame X50 Ultra 42 mm, Roborock Qrevo Curv 2 Pro 40 mm) tercih edilmelidir."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "Evcil hayvan (kedi/köpek) tüyü olan evler için hangi özellikler şart?",
+    "a": "Saç ve tüy dolanmasını önleyen çift kauçuk veya DuoBrush ana fırça, istasyonda yüksek kapasiteli toz torbası (en az 2,5–4 L) ve alerjen tutuşu için HEPA sınıfı filtre gerekir."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "Robot süpürge mop takılıyken halıyı ıslatır mı?",
+    "a": "Yeni nesil istasyonlu modeller halı algıladığında paspas pedlerini otomatik yukarı kaldırır veya istasyonda bırakır. Satın almadan önce paspas kaldırma yüksekliğinin halı hav boyundan fazla olduğundan emin olunmalıdır."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "LiDAR mı yoksa kameralı engel tanıma mı daha iyi?",
+    "a": "En güvenilir sonuç ikisinin birlikte kullanıldığı sistemlerdir: LiDAR karanlıkta bile milimetrik oda haritası çıkarırken, AI kamera yerdeki kablo, çorap ve evcil hayvan kazalarını ayırt eder."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "Roborock mu Dreame mi daha mantıklı?",
+    "a": "Her iki marka da 2026 üst segmentinde liderdir. Roborock (Qrevo Curv 2 Pro, Saros 20 Sonic) yüksek eşik ve oturmuş haritalamada güçlüdür; Dreame (X40/X50/X60 Ultra) ise kenar uzayan mop ve geniş fiyat/performans merdiveniyle öne çıkar. Karar vermeden önce Türkiye servis sürelerini ve sarf fiyatlarını kıyaslamak gerekir."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "Yerli robot süpürge alternatifi var mı?",
+    "a": "Evet. Aralık 2026 verilerinde Şımart Katya Ü (15.000 Pa, sıcak kurutma, düşük sarf maliyeti) 683 değerlendirmede 4,8 puanla öne çıkan yerli seçeneklerden biridir."
+  },
+  {
+    "cat": "Robot Süpürge",
+    "q": "Robot süpürgede en sık yaşanan şikayetler nelerdir?",
+    "a": "Türkiye şikayet platformlarında en sık görülen başlıklar; LiDAR/harita sıfırlanması, paspas su vermeme, yan fırça/toz torbası bulunabilirliği ve yetkili servis bekleme süreleridir."
+  },
+  {
+    "cat": "Robot & Dikey",
+    "q": "Dikey şarjlı süpürge mi robot süpürge mi alınmalı?",
+    "a": "Günlük düzenli zemin bakımı ve zaman tasarrufu için robot süpürge; merdiven, koltuk arası, araç içi ve ani dökülmeler için dikey/şarjlı süpürge uygundur. Dikey süpürgede yüksek modda pil ömrünün çoğunlukla 12–20 dakika civarında olduğu unutulmamalıdır."
+  },
+  {
+    "cat": "Atölye & Depo",
+    "q": "Atölye veya depoda ince toz ve talaş için ev süpürgesi kullanılır mı?",
+    "a": "Hayır. İnce talaş, alçı veya beton tozu ev tipi robot/dikey süpürgelerin motorunu ve filtresini hızla tıkar. Atölye ve depolarda L veya M toz sınıfına sahip sanayi tipi ıslak-kuru vakumlar (ör. Kärcher Pro IVM 60/30, Cleanvac WD 753) kullanılmalıdır."
+  },
+  {
+    "cat": "Hava Temizleyici",
+    "q": "Hava temizleyicide 4,8 ACH kuralı nedir?",
+    "a": "Gerçek hava temizliği için cihazın odanın toplam hacmini saatte 4,8 kez çevirmesi gerekir. 2,4 m standart tavan yüksekliğinde gerçek kapsama alanı: CADR (m³/h) ÷ 11,52 formülüyle hesaplanır."
+  },
+  {
+    "cat": "Hava Temizleyici",
+    "q": "40 m² salon için kaç CADR hava temizleyici gerekir?",
+    "a": "2,8 m tavanlı 40 m² salonun hacmi 112 m³'tür. Saatte 4,8 hava değişimi için yaklaşık 538 m³/h gerçek CADR gerekir. Bu durumda tek bir 500 m³/h cihaz (ör. Xiaomi 4 Pro) sınırda kalır; çok yüksek veya açık alanlarda 2 ünite ya da ticari seri (ör. Froumann) daha etkilidir."
+  },
+  {
+    "cat": "Hava Temizleyici",
+    "q": "Üreticilerin kutuya yazdığı m² değeri neden yanıltıcıdır?",
+    "a": "Birçok marka maksimum m² beyanını saatte yalnızca 2 hava değişimine (2 ACH) göre hesaplar. Alerji, evcil hayvan tüyü ve ince toz için gerçekçi değer 4,8 ACH hesabıyla bulunan alandır."
+  },
+  {
+    "cat": "Hava Temizleyici",
+    "q": "Yatak odası için ses seviyesi (dB) kaç olmalı?",
+    "a": "Rahat uyku için gece/uyku modunda 25–30 dB altı (en fazla 35 dB) cihazlar önerilir. Daikin MC55W (19 dB) ve Philips 2000i uyku modu bu sınıfta sessiz çalışan örneklerdir."
+  },
+  {
+    "cat": "Hava Temizleyici",
+    "q": "Yemek kokusu ve sigara dumanı için sadece HEPA filtre yeter mi?",
+    "a": "Hayır. HEPA filtre polen, toz ve PM2.5 parçacıklarını tutar; koku ve uçucu gazlar (VOC) için kalın granül aktif karbon filtre katmanı gerekir."
+  },
+  {
+    "cat": "Maliyet & TCO",
+    "q": "3 yıllık gerçek sahip olma maliyeti (TCO) nasıl hesaplanır?",
+    "a": "Cihazın ilk satın alma fiyatına ek olarak 3 yıl içinde tüketilecek ortalama HEPA filtre, toz torbası, paspas pedi, ana/yan fırça masrafı toplanır. Ucuz cihazların pahalı orijinal filtreleri 3 yıl sonunda toplam maliyeti büyütebilir."
+  },
+  {
+    "cat": "Maliyet & TCO",
+    "q": "Filtre ve sarf malzemeleri ne sıklıkla değiştirilir?",
+    "a": "Standart kullanımda robot süpürge toz torbası 1,5–2 ayda bir, ana/yan fırça 6–12 ayda bir; hava temizleyici HEPA filtresi ise ortam tozuna göre 6–12 ayda bir yenilenmelidir."
+  },
+  {
+    "cat": "Gizlilik & KVKK",
+    "q": "Vision ölçümde yüklediğim oda fotoğrafları sunucuya kaydediliyor mu?",
+    "a": "Hayır. Otomatik alan tespiti ve 4 köşe perspektif kalibrasyonu tamamen kendi telefonunuzda veya bilgisayarınızda (tarayıcı içinde) çalışır; sunucuya hiçbir fotoğraf yüklenmez veya kaydedilmez."
+  },
+  {
+    "cat": "Bağımsızlık",
+    "q": "SupurgAI linklerinden komisyon alıyor mu?",
+    "a": "Şu an sıfır komisyon / bağımsız dönemdedir. Sayfadaki tüm 'Kaynak →' bağlantıları doğrudan resmi marka ve güvenilir katalog sayfalarına gider; sponsorluk hiçbir zaman teknik puanı etkilemez."
+  },
+  {
+    "cat": "Garanti & Sigorta",
+    "q": "Ek garanti veya sigorta doğrudan siteden mi satılıyor?",
+    "a": "Hayır. Doğrudan sigorta poliçesi satışı yapılmaz. Kullanıcı talepleri yalnızca KVKK açık onayıyla lisanslı (SEDDK uyumlu) sigorta iş ortaklarına yönlendirilir."
+  },
+  {
+    "cat": "Sanayi & Ticari Robotlar",
+    "q": "Otel, AVM, fabrika ve depolar için otonom temizlik robotu nasıl seçilir?",
+    "a": "Alan büyüklüğü ve zemin tipine göre karar verilmelidir: Halı ve ofis masası altları için kompakt vakum robotları (ör. Kärcher KIRA CV 50, 32 cm yükseklik, 525 m²/saat), AVM/otel/hastane karma zeminleri için 4'ü 1 arada yıkama-süpürme robotları (ör. Pudu CC1, 15 L temiz/kirli tank, 700–1.000 m²/saat), geniş fabrika ve depolar için yüksek kapasiteli zemin yıkama veya süpürme robotları (ör. Kärcher KIRA B 50 — 2.300 m²/saat, Pudu MT1 — 35 L hazne ve 100.000 m²'ye kadar alan desteği) uygundur."
+  },
+  {
+    "cat": "Sanayi & Ticari Robotlar",
+    "q": "Kärcher KIRA CV 50, Pudu CC1 ve Pudu MT1 arasındaki temel fark nedir?",
+    "a": "Kärcher KIRA CV 50 kuru vakum odaklıdır (35 cm genişlik, 36V çift akü ile 3,5 saate kadar çalışma, Aralık 2026 Türkiye listesi 772.520 TL). Pudu CC1 süpürme, vakum, ovalama ve paspası tek gövdede birleştirir (15 L su tankları, 20 mm eşik geçişi, opsiyonel oto su/drenaj istasyonu). Pudu MT1 ise büyük alan kuru süpürücüsüdür (70 cm çift yan fırça, 35 L çöp haznesi, AI çöp tanıma ve 4–8 saat çalışma). Pudu CC1, MT1 ve KIRA B 50 Türkiye'de teklif bazlı satılır."
+  },
+  {
+    "cat": "Sanayi & Ticari Robotlar",
+    "q": "Ticari ve sanayi tipi temizlik robotlarında IEC 63327 sertifikası ne işe yarar?",
+    "a": "IEC 63327, ticari otonom zemin temizleme makinelerinin insanlarla aynı ortamda (ofis, AVM, otel, depo) güvenli çalışmasını denetleyen uluslararası güvenlik standardıdır. LiDAR, ultrasonik ve çarpışma sensörleriyle acil durma, engel algılama ve yaya güvenliği kriterlerini doğrular. Kärcher KIRA CV 50 ve KIRA B 50 gibi kurumsal modeller bu sertifikaya sahiptir."
+  }
+];
 
     const DEFAULT_STATE = {
       route: "home",
@@ -1315,7 +2497,7 @@
     } catch {}
     const saveState = () => { try { localStorage.setItem(LS_KEY, JSON.stringify({ ...state, duelIds: [] })); } catch {} };
 
-    const fmtTL = n => Number(n).toLocaleString("tr-TR") + " TL";
+    const fmtTL = n => Number(n) > 0 ? Number(n).toLocaleString("tr-TR") + " TL" : "Teklif Bazlı";
     const fmtTr = (n, d = 1) => Number(n).toFixed(d).replace(".", ",");
     const dist = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]);
 
@@ -1852,14 +3034,14 @@
 
     document.getElementById("catalogSearch").addEventListener("input", renderCatalog);
     document.getElementById("sortCatalog").addEventListener("change", renderCatalog);
-    document.getElementById("faqList").innerHTML = FAQS.map(f => `<details class="metal-card rounded-[7px] p-4"><summary class="font-semibold text-sm cursor-pointer">${f.q}</summary><p class="text-xs text-[#5b6472] mt-2 leading-relaxed">${f.a}</p></details>`).join("");
+    document.getElementById("faqList").innerHTML = FAQS.map(f => `<details class="metal-card rounded-[7px] p-4"><summary class="font-semibold text-sm cursor-pointer flex items-center justify-between gap-2"><span><span class="inline-block font-mono-num text-[9px] uppercase tracking-wider px-1.5 py-0.5 mr-2 rounded-[3px] bg-[#144235]/10 text-[#144235]">${f.cat}</span>${f.q}</span><span class="text-[#8a94a3] text-xs shrink-0">+</span></summary><p class="text-xs text-[#464f5c] mt-2.5 leading-relaxed">${f.a}</p></details>`).join("");
 
     document.getElementById("insuranceForm").addEventListener("submit", e => {
       e.preventDefault();
       state.insuranceQueue.unshift({ id: "SG-" + (200 + state.insuranceQueue.length + 1), device: document.getElementById("insDevice").value, email: document.getElementById("insEmail").value, type: document.getElementById("insType").selectedOptions[0].text, status: "Partner Bekliyor" });
       saveState(); e.target.reset(); toast("Sigorta yönlendirme talebi kaydedildi.");
     });
-    document.getElementById("bbModel").innerHTML = CATALOG.map(m => `<option value="${m.price}">${m.brand} ${m.model} (${fmtTL(m.price)})</option>`).join("");
+    document.getElementById("bbModel").innerHTML = CATALOG.filter(m => m.price > 0).map(m => `<option value="${m.price}">${m.brand} ${m.model} (${fmtTL(m.price)})</option>`).join("");
     ["bbModel", "bbAge", "bbCond"].forEach(id => document.getElementById(id).addEventListener("change", updateBB));
     document.getElementById("buybackForm").addEventListener("submit", e => {
       e.preventDefault();
