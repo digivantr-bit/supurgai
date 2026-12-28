@@ -1,7 +1,7 @@
 -- Migration 003: Maintenance logs, SEDDK-compliant insurance leads & KVKK zero-retention vision sessions
 CREATE TABLE IF NOT EXISTS maintenance_logs (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  user_device_id UUID NOT NULL REFERENCES user_devices(id) ON DELETE CASCADE,
+  user_device_id UUID NOT NULL REFERENCES user_garage_devices(id) ON DELETE CASCADE,
   part_type TEXT NOT NULL CHECK (part_type IN ('hepa_filter', 'carbon_filter', 'dust_bag', 'main_brush', 'side_brush', 'mop_pad')),
   replaced_at TIMESTAMPTZ NOT NULL DEFAULT NOW(),
   next_due_at TIMESTAMPTZ NOT NULL,
@@ -14,7 +14,7 @@ CREATE INDEX IF NOT EXISTS idx_maint_next_due ON maintenance_logs(next_due_at);
 -- Phase-1 SEDDK-compliant lead referral only (NO direct policy underwriting on platform)
 CREATE TABLE IF NOT EXISTS insurance_leads (
   id UUID PRIMARY KEY DEFAULT gen_random_uuid(),
-  user_device_id UUID REFERENCES user_devices(id) ON DELETE SET NULL,
+  user_device_id UUID REFERENCES user_garage_devices(id) ON DELETE SET NULL,
   contact_email TEXT NOT NULL,
   device_brand TEXT NOT NULL,
   device_model TEXT NOT NULL,
