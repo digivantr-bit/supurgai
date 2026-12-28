@@ -1,0 +1,823 @@
+{
+  "meta": {
+    "updated_at": "2026-12-23",
+    "locale": "tr-TR",
+    "seo_policy": "İlk 19 çekirdek marka 'index, follow' olarak açılır; kalan 50+ marka ve sanayi alt markaları fiyat/stok/filtre TCO verisi dolana kadar 'noindex' tutulur.",
+    "review_policy": "Üçüncü taraf yorum metinleri birebir kopyalanmaz; yalnızca herkese açık yıldız puanı, değerlendirme sayısı ve tekrarlayan şikayet başlıkları özetlenir.",
+    "sources": [
+      "https://www.akakce.com/robot-supurge.html",
+      "https://www.hepsiburada.com/robot-supurge-c-80160033",
+      "https://www.akakce.com/hava-temizleyici.html",
+      "https://www.hepsiburada.com/hava-temizleme-cihazi-c-80162058",
+      "https://www.hepsiburada.com/winix",
+      "https://www.hepsiburada.com/narwal",
+      "https://www.sikayetvar.com/roborock/robot-supurge",
+      "https://www.sikayetvar.com/dreame",
+      "https://www.sikayetvar.com/xiaomi/robot-supurge",
+      "https://www.sikayetvar.com/philips-ev-aletleri/robot-supurge",
+      "https://www.dyson.com.tr/products/air-quality/hava-temizleyiciler/hushjet-kompakt-hava-temizleyici/yorumlar"
+    ],
+    "monetization_mode": "independent_zero_commission",
+    "note": "Öncelikli aşamada tüm yönlendirmeler komisyonsuz olarak doğrudan official_url (resmi marka/ürün sayfaları) üzerinden yapılır. affiliate_url alanları trafik oturduktan sonra tek noktadan doldurulmak üzere boş bırakılmıştır.",
+    "product_count": 28,
+    "site_name": "SupurgAI",
+    "site_url": "https://supurgai.com.tr"
+  },
+  "core_brands": [
+    {
+      "slug": "roborock",
+      "name": "Roborock",
+      "category": [
+        "vacuum"
+      ],
+      "akakce_listings": 355,
+      "seo_index": true,
+      "common_complaint_themes": [
+        "LiDAR/harita bozulması ve istasyona dönememe",
+        "Garanti ve servis süreci şikayetleri",
+        "Şarj kontağı / fan hatası bildirimi"
+      ],
+      "official_url": "https://tr.roborock.com/pages/robot-vacuums",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "xiaomi",
+      "name": "Xiaomi",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "akakce_listings": 229,
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Haritalama sapması ve tampon hatası",
+        "Paspas su vermeme / pil ömrü kısalması",
+        "Yedek toz haznesi kapağı temini"
+      ],
+      "official_url": "https://www.mi.com/tr/product-list/vacuum-cleaner/robot-vacuum/",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "dreame",
+      "name": "Dreame",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "akakce_listings": 166,
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Yan fırça / su haznesi dayanıklılık şikayeti",
+        "Yedek toz torbası bulunabilirliği",
+        "Servis süresi ve paspas ıslatmama"
+      ],
+      "official_url": "https://tr.forum.dreametech.com/",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "ecovacs",
+      "name": "Ecovacs",
+      "category": [
+        "vacuum"
+      ],
+      "akakce_listings": 51,
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Uygulama ve konumlandırma kaynaklı şikayetler"
+      ],
+      "official_url": "https://www.hepsiburada.com/robot-supurge-c-80160033",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "dyson",
+      "name": "Dyson",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "akakce_listings": 3,
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Yüksek fiyat/performans beklentisi",
+        "HushJet serisinde yemek kokusu algılama ve minimum hız sesi"
+      ],
+      "official_url": "https://www.dyson.com.tr/",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "philips",
+      "name": "Philips",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Mop takılıyken halıya çıkmama",
+        "Yan fırça/filtre sahte uyarıları",
+        "Halı temizleme ve harita eksikliği"
+      ],
+      "official_url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "irobot",
+      "name": "iRobot",
+      "category": [
+        "vacuum"
+      ],
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Paspas odaklı olmayan sade modeller"
+      ],
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "karcher",
+      "name": "Kärcher",
+      "category": [
+        "vacuum",
+        "commercial"
+      ],
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Ağır hizmet/profesyonel fiyat bandı"
+      ],
+      "official_url": "https://www.karcher.com/tr/tr/profesyonel/urunler/toz-ve-kati-maddeler-icin-endustriyel-vakum-makineleri-c5323",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "simart",
+      "name": "Şımart",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "seo_index": true,
+      "common_complaint_themes": [
+        "Orta segment emiş ve yerli ekosistem beklentisi"
+      ],
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "narwal",
+      "name": "Narwal",
+      "category": [
+        "vacuum"
+      ],
+      "seo_index": true,
+      "note": "Mobiltel distribütörlüğüyle 2027 Q1 resmi TR çıkışı planlanıyor.",
+      "official_url": "https://www.hepsiburada.com/narwal",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "mova",
+      "name": "Mova",
+      "category": [
+        "vacuum"
+      ],
+      "seo_index": true,
+      "note": "Akakçe Aralık 2026 alarm kurulan ilk 5 marka arasında (11 ürün).",
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "tefal",
+      "name": "Tefal",
+      "category": [
+        "vacuum"
+      ],
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "arcelik",
+      "name": "Arçelik",
+      "category": [
+        "vacuum"
+      ],
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "daikin",
+      "name": "Daikin",
+      "category": [
+        "purifier"
+      ],
+      "seo_index": true,
+      "official_url": "https://www.daikin.com.tr/hava-temizleyici",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "bosch",
+      "name": "Bosch",
+      "category": [
+        "purifier",
+        "commercial"
+      ],
+      "akakce_listings": 31,
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "winix",
+      "name": "Winix",
+      "category": [
+        "purifier"
+      ],
+      "seo_index": true,
+      "official_url": "https://www.hepsiburada.com/winix",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "levoit",
+      "name": "Levoit",
+      "category": [
+        "purifier"
+      ],
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "shark",
+      "name": "Shark",
+      "category": [
+        "purifier"
+      ],
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    },
+    {
+      "slug": "fakir",
+      "name": "Fakir",
+      "category": [
+        "vacuum",
+        "purifier"
+      ],
+      "seo_index": true,
+      "official_url": "",
+      "affiliate_url": ""
+    }
+  ],
+  "verified_products": [
+    {
+      "id": "v1",
+      "cat": "vacuum",
+      "brand": "Roborock",
+      "model": "Saros 20 Sonic",
+      "spec": "36.000 Pa • 45 mm eşik • 7,95 cm ince",
+      "pa": 36000,
+      "thresh": 45,
+      "price": 69189,
+      "tco": 7800,
+      "score": 3.4,
+      "reviews": 163,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.roborock.com/",
+      "note": "Ultra yüksek emiş ve AdaptiLift 3.0. Bazı ilk hafta arıza/servis şikayetleri var."
+    },
+    {
+      "id": "v2",
+      "cat": "vacuum",
+      "brand": "Roborock",
+      "model": "Qrevo Edge 3 Pro",
+      "spec": "Yeni nesil istasyonlu • Akıllı navigasyon",
+      "pa": 25000,
+      "thresh": 40,
+      "price": 66999,
+      "tco": 7600,
+      "score": 4.3,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.roborock.com/pages/robot-vacuums",
+      "note": "Aralık 2026 yeni amiral serisi. Fan hatası/servis süresi takip edilmeli."
+    },
+    {
+      "id": "v3",
+      "cat": "vacuum",
+      "brand": "Roborock",
+      "model": "Qrevo Curv 2 Pro",
+      "spec": "25.000 Pa • 40 mm AdaptiLift • 100°C mop",
+      "pa": 25000,
+      "thresh": 40,
+      "price": 56699,
+      "tco": 7200,
+      "score": 4.1,
+      "reviews": 202,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.roborock.com/pages/robot-vacuums",
+      "note": "Yüksek eşikli ve halılı evler için güçlü. Bazı haritalama sıfırlama bildirimleri var."
+    },
+    {
+      "id": "v4",
+      "cat": "vacuum",
+      "brand": "Roborock",
+      "model": "Qrevo L Pro",
+      "spec": "18.500 Pa • 20 mm eşik • İstasyonlu",
+      "pa": 18500,
+      "thresh": 20,
+      "price": 34068,
+      "tco": 6400,
+      "score": 4.1,
+      "reviews": 322,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://tr.roborock.com/pages/robot-vacuums",
+      "note": "Orta-üst segmentin en çok incelenen modellerinden. Şarj kontağı hassasiyetine dikkat."
+    },
+    {
+      "id": "v5",
+      "cat": "vacuum",
+      "brand": "Roborock",
+      "model": "Q8 Max Pro",
+      "spec": "Çift kauçuk fırça • Fiyat/performans",
+      "pa": 10000,
+      "thresh": 20,
+      "price": 17953,
+      "tco": 5200,
+      "score": 4.2,
+      "reviews": 1879,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://tr.roborock.com/pages/robot-vacuums",
+      "note": "Yüksek yorum sayısı ve saç dolanmayan fırça. Uygulama eşleştirme şikayetleri olabiliyor."
+    },
+    {
+      "id": "v6",
+      "cat": "vacuum",
+      "brand": "Dreame",
+      "model": "X60 Ultra Complete",
+      "spec": "2026 en yeni amiral • Tam otonom istasyon",
+      "pa": 30000,
+      "thresh": 40,
+      "price": 77322,
+      "tco": 8200,
+      "score": 4.6,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.forum.dreametech.com/",
+      "note": "Aralık 2026 Akakçe en üst segment yeni model."
+    },
+    {
+      "id": "v7",
+      "cat": "vacuum",
+      "brand": "Dreame",
+      "model": "X50 Ultra Complete",
+      "spec": "Geri çekilebilir ayaklı • DuoBrush",
+      "pa": 20000,
+      "thresh": 42,
+      "price": 46799,
+      "tco": 7400,
+      "score": 4.5,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.forum.dreametech.com/forum.php?mod=viewthread&tid=156",
+      "note": "Yüksek eşik aşan popüler seri. Paspas ıslatma/servis süresi şikayetleri görüldü."
+    },
+    {
+      "id": "v8",
+      "cat": "vacuum",
+      "brand": "Dreame",
+      "model": "X40 Ultra",
+      "spec": "12.000 Pa • Uzayan mop kolu • İstasyonlu",
+      "pa": 12000,
+      "thresh": 22,
+      "price": 29399,
+      "tco": 6800,
+      "score": 4.3,
+      "reviews": 1037,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://tr.forum.dreametech.com/",
+      "note": "1.000+ değerlendirme ile yüksek güven. Ouno servis süreci şikayetleri var."
+    },
+    {
+      "id": "v9",
+      "cat": "vacuum",
+      "brand": "Dreame",
+      "model": "L10s Pro Gen 2",
+      "spec": "7.000 Pa • Fiyat/performans • Mop",
+      "pa": 7000,
+      "thresh": 20,
+      "price": 9799,
+      "tco": 4900,
+      "score": 4.5,
+      "reviews": 831,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://www.akakce.com/robot-supurge.html",
+      "note": "10 bin TL altında en yüksek puanlı giriş-orta modellerden."
+    },
+    {
+      "id": "v10",
+      "cat": "vacuum",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum 5 Pro",
+      "spec": "20.000 Pa • 5 MP AI kamera • 75 gün hazne",
+      "pa": 20000,
+      "thresh": 20,
+      "price": 49999,
+      "tco": 6200,
+      "score": 4.4,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.mi.com/tr/product/xiaomi-robot-vacuum-5-pro/",
+      "note": "Xiaomi TR resmi mağaza amiral modeli; çift uzantılı mop ve yan fırça."
+    },
+    {
+      "id": "v11",
+      "cat": "vacuum",
+      "brand": "Xiaomi",
+      "model": "Robot Vacuum H40",
+      "spec": "10.000 Pa • 4 L istasyon • Kompakt",
+      "pa": 10000,
+      "thresh": 20,
+      "price": 19499,
+      "tco": 4600,
+      "score": 4.5,
+      "reviews": 43,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://www.mi.com/tr/product-list/vacuum-cleaner/robot-vacuum/",
+      "note": "Ekonomik sarf maliyeti; uzun vadede çekiş/motor şikayetleri raporlandı."
+    },
+    {
+      "id": "v12",
+      "cat": "vacuum",
+      "brand": "Ecovacs",
+      "model": "Deebot T90 Omni",
+      "spec": "30.000 Pa • OZMO Roller 3.0 • TruePass 4WD",
+      "pa": 30000,
+      "thresh": 24,
+      "price": 30999,
+      "tco": 7500,
+      "score": 3.8,
+      "reviews": 257,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.hepsiburada.com/robot-supurge-c-80160033",
+      "note": "Rulo paspas yıkama sistemi güçlü; fiyat/Pa oranı yüksek."
+    },
+    {
+      "id": "v13",
+      "cat": "vacuum",
+      "brand": "Dyson",
+      "model": "R2 Nurovi",
+      "spec": "Islak + kuru robot • Akıllı navigasyon",
+      "pa": 0,
+      "thresh": 20,
+      "price": 32429,
+      "tco": 8200,
+      "score": 3.2,
+      "reviews": 146,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://www.dyson.com.tr/",
+      "note": "Dyson ekosistemi; düşük kullanıcı puanı (3,2) ve yüksek sarf maliyeti dikkate alınmalı."
+    },
+    {
+      "id": "v14",
+      "cat": "vacuum",
+      "brand": "Şımart",
+      "model": "Katya Ü",
+      "spec": "15.000 Pa • Sıcak kurutma • Yerli marka",
+      "pa": 15000,
+      "thresh": 20,
+      "price": 27699,
+      "tco": 4200,
+      "score": 4.8,
+      "reviews": 683,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://www.akakce.com/robot-supurge.html",
+      "note": "683 yorumda 4,8 puan ile öne çıkan yerli alternatif."
+    },
+    {
+      "id": "v15",
+      "cat": "vacuum",
+      "brand": "Narwal",
+      "model": "Freo Z10 Ultra",
+      "spec": "18.000 Pa • Akıllı kir algılama",
+      "pa": 18000,
+      "thresh": 20,
+      "price": 24999,
+      "tco": 6100,
+      "score": 4.3,
+      "reviews": 45,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.hepsiburada.com/narwal",
+      "note": "2027 Q1'de Mobiltel distribütörlüğüyle resmi TR çıkışı planlanıyor."
+    },
+    {
+      "id": "v16",
+      "cat": "vacuum",
+      "brand": "Kärcher",
+      "model": "RCV 5",
+      "spec": "5.000 Pa • LiDAR • Alman mühendisliği",
+      "pa": 5000,
+      "thresh": 20,
+      "price": 24900,
+      "tco": 5800,
+      "score": 4.5,
+      "reviews": 63,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.karcher.com/tr/tr/ev-bahce/urunler/rcv-5-robot-supurge-p12696400",
+      "note": "Kärcher TR resmi ev/ofis robotu."
+    },
+    {
+      "id": "v17",
+      "cat": "vacuum",
+      "brand": "Kärcher Pro",
+      "model": "IVM 60/30 Sanayi Tipi",
+      "spec": "Atölye & depo • Ağır hizmet L/M toz",
+      "pa": 0,
+      "thresh": 0,
+      "price": 124000,
+      "tco": 14500,
+      "score": 4.7,
+      "reviews": 0,
+      "spaces": [
+        "workshop",
+        "warehouse"
+      ],
+      "url": "https://www.karcher.com/tr/tr/profesyonel/urunler/toz-ve-kati-maddeler-icin-endustriyel-vakum-makineleri-c5323",
+      "note": "Endüstriyel talaş ve yoğun toz için sanayi tipi vakum."
+    },
+    {
+      "id": "v18",
+      "cat": "vacuum",
+      "brand": "Cleanvac",
+      "model": "WD 753 Endüstriyel",
+      "spec": "3.600 W • Islak-kuru • Yerli sanayi",
+      "pa": 0,
+      "thresh": 0,
+      "price": 11270,
+      "tco": 3200,
+      "score": 4.5,
+      "reviews": 0,
+      "spaces": [
+        "workshop",
+        "warehouse"
+      ],
+      "url": "https://www.cleanvac.com/",
+      "note": "Ekonomik yerli atölye/depo çözümü."
+    },
+    {
+      "id": "p1",
+      "cat": "purifier",
+      "brand": "Xiaomi",
+      "model": "Air Purifier 4 Pro",
+      "spec": "500 m³/h CADR • 43,4 m² (4,8 ACH) • OLED",
+      "cadr": 500,
+      "price": 13426,
+      "tco": 5400,
+      "score": 4.7,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.akakce.com/hava-temizleyici.html",
+      "note": "Geniş salon ve küçük ofislerde fiyat/CADR liderlerinden."
+    },
+    {
+      "id": "p2",
+      "cat": "purifier",
+      "brand": "Xiaomi",
+      "model": "Air Purifier 4 Compact",
+      "spec": "230 m³/h CADR • 20 m² (4,8 ACH) • Sessiz",
+      "cadr": 230,
+      "price": 5109,
+      "tco": 3400,
+      "score": 4.5,
+      "reviews": 3101,
+      "spaces": [
+        "home"
+      ],
+      "url": "https://www.akakce.com/hava-temizleyici.html",
+      "note": "3.100+ yorumla yatak/çocuk odası için en popüler kompakt cihaz."
+    },
+    {
+      "id": "p3",
+      "cat": "purifier",
+      "brand": "Philips",
+      "model": "3200 PureProtect AC3220/10",
+      "spec": "Yeni nesil • HEPA NanoProtect • Sessiz",
+      "cadr": 480,
+      "price": 18899,
+      "tco": 7200,
+      "score": 4.6,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici",
+      "note": "Philips 2026 geniş alan serisi."
+    },
+    {
+      "id": "p4",
+      "cat": "purifier",
+      "brand": "Philips",
+      "model": "2000i AC2939/10",
+      "spec": "380 m³/h CADR • 33 m² (4,8 ACH) • 46 W",
+      "cadr": 380,
+      "price": 11200,
+      "tco": 6600,
+      "score": 4.9,
+      "reviews": 16,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.philips.com.tr/c-p/AC2939_10/2000i-series-hava-temizleyici",
+      "note": "Uyku modunda çok sessiz; orijinal filtre maliyeti görece yüksek."
+    },
+    {
+      "id": "p5",
+      "cat": "purifier",
+      "brand": "Dyson",
+      "model": "HushJet Kompakt HJ10",
+      "spec": "Kompakt • Elektrostatik + Aktif Karbon",
+      "cadr": 420,
+      "price": 14499,
+      "tco": 7400,
+      "score": 4.6,
+      "reviews": 113,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.dyson.com.tr/products/air-quality/hava-temizleyiciler/hushjet-kompakt-hava-temizleyici/yorumlar",
+      "note": "Alerjide çok başarılı; yemek kokusu algılama konusunda karmaşık yorumlar var."
+    },
+    {
+      "id": "p6",
+      "cat": "purifier",
+      "brand": "Shark",
+      "model": "NeverChange5 Clean Sense IQ Max",
+      "spec": "Uzun ömürlü filtre • Akıllı sensör",
+      "cadr": 450,
+      "price": 12499,
+      "tco": 4900,
+      "score": 4.3,
+      "reviews": 812,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.hepsiburada.com/hava-temizleme-cihazi-c-80162058",
+      "note": "812 değerlendirme; düşük yıllık filtre değişim maliyeti avantajı."
+    },
+    {
+      "id": "p7",
+      "cat": "purifier",
+      "brand": "Bosch",
+      "model": "Air 4000",
+      "spec": "300 m³/h CADR • 26 m² (4,8 ACH) • HEPA 13",
+      "cadr": 300,
+      "price": 10749,
+      "tco": 5600,
+      "score": 4.5,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.akakce.com/hava-temizleyici/bosch.html",
+      "note": "Alman mühendisliği; kompakt salon ve ofisler için dengeli."
+    },
+    {
+      "id": "p8",
+      "cat": "purifier",
+      "brand": "Daikin",
+      "model": "MC55W Flash Streamer",
+      "spec": "46 m² sınıfı • 19 dB sessiz • Streamer",
+      "cadr": 410,
+      "price": 15500,
+      "tco": 5100,
+      "score": 4.7,
+      "reviews": 0,
+      "spaces": [
+        "home",
+        "office"
+      ],
+      "url": "https://www.daikin.com.tr/hava-temizleyici",
+      "note": "Uzun ömürlü elektrostatik + Flash Streamer filtre teknolojisi."
+    },
+    {
+      "id": "p9",
+      "cat": "purifier",
+      "brand": "Winix",
+      "model": "Zero Pro",
+      "spec": "ECARF sertifikalı • True HEPA + Karbon",
+      "cadr": 470,
+      "price": 17819,
+      "tco": 8500,
+      "score": 4.7,
+      "reviews": 379,
+      "spaces": [
+        "home",
+        "office",
+        "workshop"
+      ],
+      "url": "https://www.hepsiburada.com/winix",
+      "note": "Alerjik kullanıcıların favorisi; Güney Kore üretimi."
+    },
+    {
+      "id": "p10",
+      "cat": "purifier",
+      "brand": "Froumann",
+      "model": "N100-V Büyük Alan",
+      "spec": "Ofis / atölye / depo yüksek kapasite",
+      "cadr": 950,
+      "price": 48000,
+      "tco": 9800,
+      "score": 4.6,
+      "reviews": 0,
+      "spaces": [
+        "office",
+        "workshop",
+        "warehouse"
+      ],
+      "url": "https://froumann.com/",
+      "note": "Yüksek hacimli ticari ve atölye alanları için profesyonel hava temizleyici."
+    }
+  ],
+  "high_intent_vs_pages": [
+    {
+      "slug": "roborock-vs-dreame",
+      "title": "Roborock mu Dreame mi? 2026 Karşılaştırma ve Şikayet Özeti"
+    },
+    {
+      "slug": "roborock-qrevo-vs-ecovacs-t90-omni",
+      "title": "Roborock Qrevo L Pro vs Ecovacs Deebot T90 Omni"
+    },
+    {
+      "slug": "dreame-x40-ultra-vs-roborock-saros-20",
+      "title": "Dreame X40 Ultra vs Roborock Saros 20 Sonic"
+    },
+    {
+      "slug": "3cm-esik-asan-robot-supurgeler",
+      "title": "3 cm Eşik Aşan Robot Süpürgeler (2026 Test & Liste)"
+    },
+    {
+      "slug": "xiaomi-4-pro-vs-philips-2000i",
+      "title": "Xiaomi Air Purifier 4 Pro vs Philips 2000i: 4,8 ACH Gerçek Alan"
+    },
+    {
+      "slug": "dyson-hushjet-vs-shark-neverchange5",
+      "title": "Dyson HushJet vs Shark NeverChange5: Sessizlik ve Koku Testi"
+    },
+    {
+      "slug": "winix-zero-pro-vs-daikin-mc55w",
+      "title": "Winix Zero Pro vs Daikin MC55W: Alerji ve Filtre Maliyeti"
+    },
+    {
+      "slug": "40-m2-salon-icin-hava-temizleyici",
+      "title": "40 m² Salon İçin Gerçek CADR Hesabı (4,8 ACH Kuralı)"
+    }
+  ]
+}

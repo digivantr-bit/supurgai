@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #ffffff;
+  --bg-satin: #f3f5f8;
+  --fume: #1c2026;
+  --fume-mid: #3a414c;
+  --muted: #5b6472;
+  --chrome: #c4cbd6;
+  --chrome-strong: #939dac;
+  --green: #144235;
+  --green-mid: #236854;
+  --burgundy: #6c1828;
+  --burgundy-mid: #96263b;
+}
+
+.chrome-bar {
+  height: 5px;
+  background: linear-gradient(90deg, #1b1f25 0%, #5b6472 14%, #f8fafc 24%, #8e98a6 32%, #ffffff 44%, #174a3b 62%, #3b8a72 70%, #103429 76%, #6c1828 84%, #b53b52 92%, #3d0d16 100%);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.16);
+}
+
+.metal-card {
+  background:
+    repeating-linear-gradient(180deg, rgba(255,255,255,0.28) 0px, rgba(255,255,255,0) 1px, rgba(0,0,0,0.015) 2px),
+    linear-gradient(155deg, #ffffff 0%, #eff2f6 38%, #e2e7ee 62%, #f8f9fb 100%);
+  border: 1px solid #adb6c4;
+  box-shadow: inset 0 1.5px 0 #ffffff, inset 0 -1px 0 rgba(110,120,136,0.25), 0 14px 32px -20px rgba(20,26,36,0.28);
+}
+
+.btn-chrome {
+  background: linear-gradient(180deg, #ffffff 0%, #e6ebf2 36%, #c6ceda 50%, #e9edf3 72%, #fdfeff 100%);
+  color: #1c2026;
+  border: 1px solid #8a94a3;
+  box-shadow: inset 0 1.5px 0 rgba(255,255,255,0.98), inset 0 -1px 1px rgba(100,110,126,0.35), 0 3px 9px -3px rgba(20,26,36,0.26);
+}
+
+.btn-fume {
+  background: linear-gradient(180deg, #5d6673 0%, #2b313a 42%, #181c22 52%, #313842 100%);
+  color: #f8fafc;
+  border: 1px solid #16191e;
+  box-shadow: inset 0 1px 0 rgba(255,255,255,0.42), inset 0 -1px 1px rgba(0,0,0,0.55), 0 4px 12px -4px rgba(18,22,29,0.55);
+}
+
+.btn-burgundy {
+  background: linear-gradient(180deg, #c2425a 0%, #8a1f34 44%, #57111f 52%, #7d1c2f 100%);
+  color: #ffffff;
+  border: 1px solid #4d0e1a;
+  box-shadow: inset 0 1px 0 rgba(255,222,228,0.58), inset 0 -1.5px 2px rgba(45,5,13,0.55), 0 5px 14px -4px rgba(108,24,40,0.52);
+}
+
+.badge-green-metal {
+  background: linear-gradient(180deg, #29775f 0%, #144435 55%, #1c5b48 100%);
+  color: #f4faf7;
+  border: 1px solid #0e3025;
+  box-shadow: inset 0 1px 0 rgba(188,240,222,0.48);
+}

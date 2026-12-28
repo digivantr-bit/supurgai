@@ -1,0 +1,17 @@
+{
+  "name": "SupurgAI — Bağımsız Temizlik & Hava Karar Platformu",
+  "short_name": "SupurgAI",
+  "description": "Fotoğraftan cihaz içi alan ölçümü, 4,8 ACH CADR hesabı ve 3 yıllık TCO karşılaştırması.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1c2026",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
