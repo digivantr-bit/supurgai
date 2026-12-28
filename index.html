@@ -153,6 +153,10 @@
   <meta property="og:title" content="SupurgAI — Mekanınıza Göre Robot Süpürge ve Hava Temizleyici Seçimi" />
   <meta property="og:description" content="Fotoğraftan cihaz içi otomatik alan ölçümü, 4,8 ACH gerçek CADR hesabı, 3 yıllık TCO ve bağımsız model karşılaştırması. Ev, ofis, atölye ve depo için." />
   <meta property="og:url" content="https://supurgai.vercel.app/" />
+  <meta property="og:image" content="https://supurgai.vercel.app/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:image" content="https://supurgai.vercel.app/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="SupurgAI — Bağımsız Robot Süpürge & Hava Temizleyici Karar Platformu" />
   <meta name="twitter:description" content="Cihaz içi alan ölçümü, 4,8 ACH gerçek CADR hesabı ve 3 yıllık toplam maliyet (TCO) karşılaştırması." />
@@ -173,7 +177,16 @@
       "@type": "Organization",
       "name": "SupurgAI",
       "url": "https://supurgai.vercel.app/",
-      "areaServed": "TR"
+      "areaServed": "TR",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "customer support",
+        "areaServed": "TR",
+        "availableLanguage": [
+          "tr"
+        ],
+        "url": "https://supurgai.vercel.app/#iletisim"
+      }
     },
     {
       "@type": "FAQPage",
@@ -1610,7 +1623,7 @@
         <button type="button" data-route="guide" class="nav-tab">Rehber &amp; SSS</button>
         <button type="button" data-route="evim" class="nav-tab">Evim</button>
         <button type="button" data-route="buyback" class="nav-tab">Takas</button>
-        <button type="button" data-route="admin" class="nav-tab">Yönetim</button>
+        <button type="button" data-route="contact" class="nav-tab">İletişim</button>
       </nav>
 
       <div class="flex items-center gap-2 shrink-0">
@@ -1628,7 +1641,7 @@
         <button type="button" data-route="guide" class="nav-tab">Rehber &amp; SSS</button>
       <button type="button" data-route="evim" class="nav-tab">Evim</button>
       <button type="button" data-route="buyback" class="nav-tab">Takas</button>
-      <button type="button" data-route="admin" class="nav-tab">Yönetim</button>
+      <button type="button" data-route="contact" class="nav-tab">İletişim</button>
     </div>
   </header>
 
@@ -2082,6 +2095,81 @@
       </div>
     </div>
 
+
+    <!-- CONTACT / İLETİŞİM -->
+    <section id="page-contact" class="hidden space-y-6">
+      <div class="panel-chrome p-6 sm:p-8 space-y-2">
+        <span class="font-mono-num text-[10px] tracking-[0.14em] uppercase text-[#144235] font-semibold">İLETİŞİM &amp; GERİ BİLDİRİM</span>
+        <h2 class="font-display text-2xl sm:text-3xl text-[#1c2026]">SupurgAI Ekibine Ulaşın</h2>
+        <p class="text-sm text-[#5b6472] max-w-2xl leading-relaxed">Model önerisi, güncel fiyat düzeltmesi, ticari/sanayi otonom temizlik robotu teklif talebi veya iş birliği için aşağıdaki formu doldurabilirsiniz.</p>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <form id="contactForm" onsubmit="submitContactForm(event)" class="lg:col-span-2 panel-white p-6 sm:p-7 space-y-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="block space-y-1.5 text-xs font-medium text-[#1c2026]">
+              <span>Ad Soyad</span>
+              <input id="ctName" type="text" required placeholder="Adınız Soyadınız" class="w-full px-3.5 py-2.5 rounded-[6px] border hairline bg-[#fafbfd] text-sm text-[#1c2026] focus:outline-none focus:ring-2 focus:ring-[#144235]/30" />
+            </label>
+            <label class="block space-y-1.5 text-xs font-medium text-[#1c2026]">
+              <span>E-posta Adresi</span>
+              <input id="ctEmail" type="email" required placeholder="ornek@eposta.com" class="w-full px-3.5 py-2.5 rounded-[6px] border hairline bg-[#fafbfd] text-sm text-[#1c2026] focus:outline-none focus:ring-2 focus:ring-[#144235]/30" />
+            </label>
+          </div>
+
+          <label class="block space-y-1.5 text-xs font-medium text-[#1c2026]">
+            <span>Konu</span>
+            <select id="ctTopic" class="w-full px-3.5 py-2.5 rounded-[6px] border hairline bg-[#fafbfd] text-sm text-[#1c2026] focus:outline-none focus:ring-2 focus:ring-[#144235]/30">
+              <option value="Genel Soru">Genel Soru</option>
+              <option value="Model Önerisi">Kataloğa Model Önerisi</option>
+              <option value="Fiyat / Veri Düzeltmesi">Fiyat veya Teknik Veri Düzeltmesi</option>
+              <option value="Sanayi & Ticari Robot Talebi">Sanayi / Ticari Otonom Robot Talebi</option>
+              <option value="İş Birliği & Reklam">İş Birliği &amp; Reklam</option>
+            </select>
+          </label>
+
+          <label class="block space-y-1.5 text-xs font-medium text-[#1c2026]">
+            <span>Mesajınız</span>
+            <textarea id="ctMessage" rows="5" required placeholder="Sorunuzu, model adını veya mekan büyüklüğünüzü kısaca yazabilirsiniz..." class="w-full px-3.5 py-2.5 rounded-[6px] border hairline bg-[#fafbfd] text-sm text-[#1c2026] focus:outline-none focus:ring-2 focus:ring-[#144235]/30"></textarea>
+          </label>
+
+          <label class="flex items-start gap-2.5 text-xs text-[#5b6472] cursor-pointer">
+            <input id="ctConsent" type="checkbox" required class="mt-0.5 accent-[#144235]" />
+            <span>KVKK kapsamında mesajımın yalnızca talebime dönüş yapılması amacıyla işlenmesini kabul ediyorum.</span>
+          </label>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button type="submit" class="btn-forest !py-2.5 !px-5 !text-xs">Mesajı Kaydet &amp; Gönder</button>
+            <button type="button" onclick="copyContactDraft()" class="btn-chrome !py-2.5 !px-4 !text-xs">Mesaj Metnini Kopyala</button>
+          </div>
+
+          <div id="ctStatus" class="hidden text-xs rounded-[6px] border hairline bg-[#f4f8f6] text-[#144235] p-3 leading-relaxed"></div>
+        </form>
+
+        <aside class="space-y-4">
+          <div class="panel-white p-5 space-y-3 text-xs text-[#5b6472]">
+            <p class="font-mono-num text-[10px] font-semibold tracking-[0.12em] text-[#1c2026]">DOĞRUDAN BİLGİLER</p>
+            <div class="space-y-2 leading-relaxed">
+              <p><strong class="text-[#1c2026]">Konum:</strong> İstanbul, Türkiye</p>
+              <p><strong class="text-[#1c2026]">Tipik Yanıt:</strong> 24 iş saati içinde</p>
+              <p><strong class="text-[#1c2026]">Kapsam:</strong> Ev, ofis, atölye, depo ve sanayi tipi temizlik çözümleri</p>
+              <p><strong class="text-[#1c2026]">Gizlilik:</strong> Oda fotoğrafları sunucularımıza gönderilmez (KVKK sıfır saklama)</p>
+            </div>
+          </div>
+
+          <div class="panel-white p-5 space-y-2.5 text-xs">
+            <p class="font-mono-num text-[10px] font-semibold tracking-[0.12em] text-[#1c2026]">HIZLI KISAYOLLAR</p>
+            <div class="flex flex-col items-start gap-2 text-[#5b6472]">
+              <button type="button" data-route="guide" class="hover:text-[#1c2026] underline decoration-[#cbd5e1] underline-offset-4">Rehber &amp; 23 Soru-Cevap →</button>
+              <button type="button" data-route="compare" class="hover:text-[#1c2026] underline decoration-[#cbd5e1] underline-offset-4">50 Modeli Karşılaştır →</button>
+              <button type="button" data-route="vision" class="hover:text-[#1c2026] underline decoration-[#cbd5e1] underline-offset-4">Vision m&sup2; Ölçüm Aracı →</button>
+              <button type="button" data-route="buyback" class="hover:text-[#1c2026] underline decoration-[#cbd5e1] underline-offset-4">Takas &amp; İkinci El Hesabı →</button>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
   </main>
 
   <!-- LAUNCH FOOTER -->
@@ -2089,7 +2177,7 @@
     <div class="max-w-[1220px] mx-auto px-4 sm:px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8 text-xs text-[#5b6472]">
       <div class="space-y-2 md:col-span-2">
         <span class="font-display text-lg text-[#1c2026]">SupurgAI</span>
-        <p class="max-w-sm leading-relaxed">Ev, ofis, atölye ve depo için bağımsız hava temizleme ve süpürge karar platformu. Geçici çalışma adı.</p>
+        <p class="max-w-sm leading-relaxed">Ev, ofis, atölye, depo ve sanayi için bağımsız hava temizleme ve süpürge karar platformu. &copy; 2026 SupurgAI.</p>
       </div>
       <div class="space-y-2">
         <p class="font-mono-num text-[10px] font-semibold text-[#1c2026]">PLATFORMLAR</p>
@@ -2098,6 +2186,8 @@
           <button type="button" data-route="compare" class="hover:text-[#1c2026]">Karşılaştır &amp; TCO</button>
           <button type="button" data-route="blog" class="hover:text-[#1c2026]">Blog</button>
           <button type="button" data-route="guide" class="hover:text-[#1c2026]">Rehber &amp; SSS</button>
+          <button type="button" data-route="contact" class="hover:text-[#1c2026]">İletişim</button>
+          <button type="button" data-route="admin" class="hover:text-[#1c2026] opacity-70">Sistem Yönetimi</button>
         </div>
       </div>
       <div class="space-y-2">
@@ -3228,6 +3318,7 @@
     const saveState = () => { try { localStorage.setItem(LS_KEY, JSON.stringify({ ...state, duelIds: [] })); } catch {} };
 
     const fmtTL = n => Number(n) > 0 ? Number(n).toLocaleString("tr-TR") + " TL" : "Teklif Bazlı";
+    const fmtTCO = n => Number(n) > 0 ? Number(n).toLocaleString("tr-TR") + " TL" : "—";
     const fmtTr = (n, d = 1) => Number(n).toFixed(d).replace(".", ",");
     const dist = (a, b) => Math.hypot(b[0] - a[0], b[1] - a[1]);
 
@@ -3241,7 +3332,7 @@
 
     function setRoute(route) {
       state.route = route;
-      ["home", "vision", "compare", "blog", "guide", "evim", "buyback", "admin"].forEach(r => {
+      ["home", "vision", "compare", "blog", "guide", "evim", "buyback", "contact", "admin"].forEach(r => {
         document.getElementById("page-" + r).classList.toggle("hidden", r !== route);
       });
       document.querySelectorAll("[data-route].nav-tab").forEach(b => b.classList.toggle("active", b.getAttribute("data-route") === route));
@@ -3374,7 +3465,7 @@
             <h3 class="font-display text-lg">${vac.brand} ${vac.model}</h3>
             <p class="font-mono-num text-[11px] text-[#5b6472]">${vac.spec}</p>
             <div class="flex items-center justify-between pt-1.5 text-xs">
-              <span class="font-mono-num font-semibold">${fmtTL(vac.price)} • 3Y: ${fmtTL(vac.tco)}</span>
+              <span class="font-mono-num font-semibold">${fmtTL(vac.price)} • 3Y: ${fmtTCO(vac.tco)}</span>
               <button type="button" onclick="addDeviceToGarage('${vac.id}')" class="btn-chrome !py-1 !px-2.5 !text-[11px]">Evim’e Ekle</button>
             </div>
           </div>
@@ -3410,8 +3501,8 @@
       const sort = document.getElementById("sortCatalog").value;
       let items = CATALOG.filter(i => (state.catFilter === "all" || i.cat === state.catFilter) && (`${i.brand} ${i.model} ${i.spec}`.toLowerCase().includes(q)));
       if (sort === "score") items.sort((a, b) => b.score - a.score);
-      if (sort === "tco") items.sort((a, b) => a.tco - b.tco);
-      if (sort === "price") items.sort((a, b) => a.price - b.price);
+      if (sort === "tco") items.sort((a, b) => (a.tco || Infinity) - (b.tco || Infinity));
+      if (sort === "price") items.sort((a, b) => (a.price || Infinity) - (b.price || Infinity));
 
       document.getElementById("catalogRows").innerHTML = items.map(i => `
         <tr class="hover:bg-[#f4f6f9]">
@@ -3420,7 +3511,7 @@
           <td class="p-3.5"><span class="font-mono-num text-[10px] px-2 py-0.5 rounded-[3px] ${i.cat === "vacuum" ? "badge-burgundy-metal" : "badge-green-metal"}">${i.cat === "vacuum" ? "SÜPÜRGE" : "HAVA"}</span></td>
           <td class="p-3.5 font-mono-num text-[11px] text-[#464f5c]">${i.spec}</td>
           <td class="p-3.5 font-mono-num font-semibold">${fmtTL(i.price)}</td>
-          <td class="p-3.5 font-mono-num font-semibold text-[#144235]">${fmtTL(i.tco)}</td>
+          <td class="p-3.5 font-mono-num font-semibold text-[#144235]">${fmtTCO(i.tco)}</td>
           <td class="p-3.5 font-mono-num font-semibold">${i.score.toFixed(1)}</td>
           <td class="p-3.5 text-right whitespace-nowrap space-x-1.5"><a href="${i.url}" target="_blank" rel="noopener noreferrer" class="btn-green !py-1 !px-2 !text-[10px] inline-flex items-center">Kaynak &rarr;</a><button type="button" onclick="addDeviceToGarage('${i.id}')" class="btn-chrome !py-1 !px-2 !text-[10px]">+ Evim</button></td>
         </tr>
@@ -3447,7 +3538,7 @@
           <h4 class="font-display text-lg">${m.brand} ${m.model}</h4>
           <p class="font-mono-num text-xs text-[#5b6472]">${m.spec}</p>
           <p class="text-xs"><strong>Fiyat:</strong> ${fmtTL(m.price)}</p>
-          <p class="text-xs text-[#144235]"><strong>3 Yıl TCO:</strong> ${fmtTL(m.tco)}</p>
+          <p class="text-xs text-[#144235]"><strong>3 Yıl TCO:</strong> ${fmtTCO(m.tco)}</p>
           <p class="text-xs text-[#5b6472] pt-1 border-t hairline">${m.note}</p>
           <a href="${m.url}" target="_blank" rel="noopener noreferrer" class="btn-green !py-1.5 !px-3 !text-[11px] inline-flex items-center mt-1">Resmi Kaynağa Git &rarr;</a>
         </div>`).join("")}</div>`);
@@ -3991,6 +4082,39 @@
       e.target.reset();
       toast("Bültene kaydedildi (demo: tarayıcı içi kayıt).");
     });
+
+  
+    // ---- CONTACT FORM ----
+    function submitContactForm(e) {
+      e.preventDefault();
+      const name = document.getElementById("ctName").value.trim();
+      const email = document.getElementById("ctEmail").value.trim();
+      const topic = document.getElementById("ctTopic").value;
+      const message = document.getElementById("ctMessage").value.trim();
+      const consent = document.getElementById("ctConsent").checked;
+      if (!name || !email || !message || !consent) return;
+      const entry = { name, email, topic, message, date: new Date().toLocaleString("tr-TR") };
+      try {
+        const list = JSON.parse(localStorage.getItem("supurgai_contacts") || "[]");
+        list.unshift(entry);
+        localStorage.setItem("supurgai_contacts", JSON.stringify(list));
+      } catch (_) {}
+      const box = document.getElementById("ctStatus");
+      box.classList.remove("hidden");
+      box.innerHTML = `<strong>Teşekkürler ${name}.</strong> Mesajınız ("${topic}") cihazınızda kaydedildi. Özel e-posta sunucusu henüz bağlı olmadığından, dilerseniz <strong>Mesaj Metnini Kopyala</strong> butonuyla metni kopyalayıp doğrudan iletebilirsiniz.`;
+      document.getElementById("contactForm").reset();
+      if (typeof showToast === "function") showToast("Mesajınız kaydedildi.");
+    }
+
+    function copyContactDraft() {
+      const name = document.getElementById("ctName").value.trim() || "-";
+      const email = document.getElementById("ctEmail").value.trim() || "-";
+      const topic = document.getElementById("ctTopic").value;
+      const message = document.getElementById("ctMessage").value.trim() || "-";
+      const txt = `SupurgAI İletişim\nAd Soyad: ${name}\nE-posta: ${email}\nKonu: ${topic}\nMesaj: ${message}`;
+      if (navigator.clipboard) navigator.clipboard.writeText(txt).catch(() => {});
+      if (typeof showToast === "function") showToast("Mesaj metni panoya kopyalandı.");
+    }
 
   </script>
   <!-- KVKK Çerez Tercih Bandı -->
